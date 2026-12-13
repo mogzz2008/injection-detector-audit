@@ -1,0 +1,6 @@
+data/raw/
+data/*.parquet
+models/*/
+__pycache__/
+*.pyc
+venv/

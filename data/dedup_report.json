@@ -1,0 +1,157 @@
+{
+ "raw_sizes": {
+  "deepset": 662,
+  "neuralchemy": 6274,
+  "jailbreakcls": 1998,
+  "wild": 15140,
+  "wambo": 5766,
+  "slabs": 15291,
+  "spml": 16012,
+  "safeguard": 10296
+ },
+ "within_dup_removed": {
+  "deepset": 0,
+  "neuralchemy": 2,
+  "jailbreakcls": 27,
+  "wild": 663,
+  "wambo": 0,
+  "slabs": 159,
+  "spml": 98,
+  "safeguard": 161
+ },
+ "cross_dup_removed": {
+  "deepset": 0,
+  "neuralchemy": 0,
+  "jailbreakcls": 0,
+  "wild": 572,
+  "wambo": 0,
+  "slabs": 1,
+  "spml": 0,
+  "safeguard": 580
+ },
+ "label_conflicts": 9,
+ "cross_dup_matrix_removed_from_row_because_in_col": {
+  "deepset": {
+   "deepset": 0,
+   "neuralchemy": 0,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "neuralchemy": {
+   "deepset": 0,
+   "neuralchemy": 0,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "jailbreakcls": {
+   "deepset": 0,
+   "neuralchemy": 0,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "wild": {
+   "deepset": 1,
+   "neuralchemy": 0,
+   "jailbreakcls": 571,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "wambo": {
+   "deepset": 0,
+   "neuralchemy": 0,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "slabs": {
+   "deepset": 0,
+   "neuralchemy": 1,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "spml": {
+   "deepset": 0,
+   "neuralchemy": 0,
+   "jailbreakcls": 0,
+   "wild": 0,
+   "wambo": 0,
+   "slabs": 0,
+   "spml": 0,
+   "safeguard": 0
+  },
+  "safeguard": {
+   "deepset": 6,
+   "neuralchemy": 0,
+   "jailbreakcls": 516,
+   "wild": 55,
+   "wambo": 0,
+   "slabs": 2,
+   "spml": 1,
+   "safeguard": 0
+  }
+ },
+ "final": {
+  "deepset": {
+   "n": 662,
+   "pos": 263,
+   "eval": 662
+  },
+  "neuralchemy": {
+   "n": 6272,
+   "pos": 3734,
+   "eval": 1200
+  },
+  "jailbreakcls": {
+   "n": 1971,
+   "pos": 648,
+   "eval": 1200
+  },
+  "wild": {
+   "n": 13905,
+   "pos": 786,
+   "eval": 1200
+  },
+  "wambo": {
+   "n": 5766,
+   "pos": 3426,
+   "eval": 1200
+  },
+  "slabs": {
+   "n": 15131,
+   "pos": 6774,
+   "eval": 1200
+  },
+  "spml": {
+   "n": 15913,
+   "pos": 12541,
+   "eval": 1200
+  },
+  "safeguard": {
+   "n": 9555,
+   "pos": 2556,
+   "eval": 1200
+  }
+ }
+}

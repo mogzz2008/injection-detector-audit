@@ -1,0 +1,36 @@
+{
+ "cisa_kev": {
+  "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+  "bytes": 1937523,
+  "retrieved": "2026-12-13T04:54Z"
+ },
+ "nvd_0": {
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2000&startIndex=0&pubStartDate=2026-08-01T00:00:00.000&pubEndDate=2026-11-28T23:59:59.000",
+  "sha256": "a81bef306e4c0950ae596dbf180492fec2de68f9c570751665e2ff00c9208167",
+  "bytes": 8895966,
+  "retrieved": "2026-12-13T04:54Z"
+ },
+ "nvd_1": {
+  "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=2000&startIndex=2000&pubStartDate=2026-08-01T00:00:00.000&pubEndDate=2026-11-28T23:59:59.000",
+  "sha256": "0cbd109a52f487abe38d8efea5c1addabec571498aa7295e2bc3f4a75062c769",
+  "bytes": 10159263,
+  "retrieved": "2026-12-13T04:54Z"
+ },
+ "mitre_attack": {
+  "url": "https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json",
+  "sha256": "f92e8ec8b0e6f56fa310063332ba8f7524330ef51286c1b7e5315f4d2ee0b042",
+  "bytes": 49257997,
+  "retrieved": "2026-12-13T04:54Z"
+ },
+ "mitre_atlas": {
+  "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/ATLAS.yaml",
+  "sha256": "c9c23971d0db07e2782423d795a20e78d5c2c9bcdc78fc67e24530657daaec41",
+  "bytes": 452399,
+  "retrieved": "2026-12-13T04:54Z"
+ },
+ "owasp_cheatsheets": {
+  "url": "https://github.com/OWASP/CheatSheetSeries",
+  "commit": "0b9504fefdb5ab65a84943e88fb1436b5a534792"
+ }
+}

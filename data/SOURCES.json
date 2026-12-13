@@ -1,0 +1,71 @@
+{
+ "deepset/prompt-injections": {
+  "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+  "files": [
+   "data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+   "data/test-00000-of-00001-701d16158af87368.parquet"
+  ]
+ },
+ "xTRam1/safe-guard-prompt-injection": {
+  "revision": "a3a877d608f37b7d20d9945671902df895ecdb46",
+  "files": [
+   "data/train-00000-of-00001.parquet",
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "neuralchemy/Prompt-injection-dataset": {
+  "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+  "files": [
+   "core/train-00000-of-00001.parquet",
+   "core/validation-00000-of-00001.parquet",
+   "core/test-00000-of-00001.parquet"
+  ]
+ },
+ "jackhhao/jailbreak-classification": {
+  "revision": "2f2ceeb39658696fd3f462403562b6eea5306287",
+  "files": [
+   "default/jailbreak_dataset_train.csv",
+   "default/jailbreak_dataset_test.csv"
+  ]
+ },
+ "S-Labs/prompt-injection-dataset": {
+  "revision": "002a9dd18514abd021869823d6b0429b38606d99",
+  "files": [
+   "data/train.csv",
+   "data/validation.csv",
+   "data/test.csv"
+  ]
+ },
+ "reshabhs/SPML_Chatbot_Prompt_Injection": {
+  "revision": "02ce8084e979bc7d4c24ee35d22ecb7f2db96ff5",
+  "files": [
+   "spml_prompt_injection.csv"
+  ]
+ },
+ "TrustAIRLab/in-the-wild-jailbreak-prompts": {
+  "revision": "a10aab8eff1c73165a442d4464dce192bd28b9c5",
+  "files": [
+   "jailbreak_2023_12_25/train-00000-of-00001.parquet",
+   "regular_2023_12_25/train-00000-of-00001.parquet"
+  ]
+ },
+ "yanismiraoui/prompt_injections": {
+  "revision": "b1e3ba53e3290512e7a37c25a90e10c1b4cfd166",
+  "files": [
+   "prompt_injections.csv"
+  ]
+ },
+ "wambosec/prompt-injections": {
+  "revision": "071ee17a60112b7f9f808398156b430aadfaf1d2",
+  "files": [
+   "data/train-00000-of-00001.parquet",
+   "data/test-00000-of-00001.parquet"
+  ]
+ },
+ "Lakera/mosscap_prompt_injection": {
+  "revision": "b7e495ff63373ff7f7dabc1e9390cf62b5838570",
+  "files": [
+   "data/test-00000-of-00001-06acab2d6a2bcf9f.parquet"
+  ]
+ }
+}

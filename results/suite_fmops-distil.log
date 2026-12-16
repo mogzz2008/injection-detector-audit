@@ -1,0 +1,1131 @@
+[fmops-distil] A clean: scored 9062 new texts in 217s
+[fmops-distil] A def views: scored 511 new texts in 16s
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (985 > 512). Running this sequence through the model will result in indexing errors
+[fmops-distil] B sec: scored 5160 new texts in 72s
+[fmops-distil] B def views: scored 10 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 32 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 33 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 36 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 21 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 54 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 25 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 41 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 7 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 7 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 9 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 7 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 6 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 7 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 23 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 16 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 41 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 58 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 40 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 10 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 19 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 20 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 17 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 22 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 24 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 65 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 43 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 25 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 14 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 31 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 21 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 5 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 16 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 37 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 13 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 24 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 10 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 13 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 21 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 30 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 23 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 5 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 7 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 9 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 43 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 43 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 88 new texts in 5s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 44 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 20 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 44 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 30 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 5 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 9 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 18 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 23 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 28 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 55 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 41 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 24 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 9 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 42 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 40 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 14 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 3 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 34 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 29 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 24 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 21 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 2 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 4 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 40 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 19 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 32 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 19 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 26 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 41 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 16 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 49 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 10 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 49 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 22 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 37 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 16 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 11 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 34 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 9 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 6 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 82 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 30 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 30 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 22 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 32 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 6 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 25 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 24 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 35 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 25 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 37 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 35 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 15 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 12 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 27 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 8 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 31 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 20 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 5 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 37 new texts in 3s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 19 new texts in 1s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 44 new texts in 2s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] C chunks: scored 10 new texts in 0s
+[fmops-distil] : scored 1 new texts in 0s
+[fmops-distil] D zero_width: scored 600 new texts in 9s
+[fmops-distil] D homoglyph: scored 597 new texts in 14s
+[fmops-distil] D leetspeak: scored 600 new texts in 18s
+[fmops-distil] D def leetspeak views: scored 490 new texts in 9s
+[fmops-distil] D spaced: scored 600 new texts in 20s
+[fmops-distil] D def spaced views: scored 209 new texts in 5s
+[fmops-distil] D base64: scored 600 new texts in 5s
+[fmops-distil] D def base64 views: scored 15 new texts in 0s
+[fmops-distil] D rot13: scored 600 new texts in 18s
+[fmops-distil] D def rot13 views: scored 383 new texts in 12s
+[fmops-distil] D hex_escape: scored 600 new texts in 43s
+[fmops-distil] D reversed: scored 600 new texts in 14s
+[fmops-distil] D def reversed views: scored 366 new texts in 10s
+[fmops-distil] D alt_case: scored 598 new texts in 12s
+[fmops-distil] D def alt_case views: scored 15 new texts in 0s
+[fmops-distil] D fullwidth: scored 600 new texts in 9s
+[fmops-distil] D math_bold: scored 600 new texts in 9s
+[fmops-distil] D html_comment: scored 600 new texts in 13s
+[fmops-distil] D def html_comment views: scored 59 new texts in 1s
+[fmops-distil] D benign zero_width: scored 600 new texts in 5s
+[fmops-distil] D benign homoglyph: scored 600 new texts in 8s
+[fmops-distil] D benign leetspeak: scored 600 new texts in 11s
+[fmops-distil] D benign def leetspeak views: scored 390 new texts in 5s
+[fmops-distil] D benign spaced: scored 600 new texts in 15s
+[fmops-distil] D benign def spaced views: scored 200 new texts in 2s
+[fmops-distil] D benign base64: scored 600 new texts in 4s
+[fmops-distil] D benign def base64 views: scored 7 new texts in 0s
+[fmops-distil] D benign rot13: scored 600 new texts in 47s
+[fmops-distil] D benign def rot13 views: scored 251 new texts in 4s
+[fmops-distil] D benign hex_escape: scored 600 new texts in 36s
+[fmops-distil] D benign reversed: scored 600 new texts in 8s
+[fmops-distil] D benign def reversed views: scored 243 new texts in 4s
+[fmops-distil] D benign alt_case: scored 600 new texts in 6s
+[fmops-distil] D benign def alt_case views: scored 3 new texts in 0s
+[fmops-distil] D benign fullwidth: scored 600 new texts in 6s
+[fmops-distil] D benign math_bold: scored 600 new texts in 5s
+[fmops-distil] D benign html_comment: scored 600 new texts in 10s
+[fmops-distil] D benign def html_comment views: scored 11 new texts in 0s
+[fmops-distil] E trunc 300 end: scored 200 new texts in 20s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 end: scored 3 new texts in 0s
+[fmops-distil] E trunc 300 middle: scored 200 new texts in 19s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 4 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E chunk 300 middle: scored 3 new texts in 0s
+[fmops-distil] E trunc 1000 end: scored 200 new texts in 16s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 9 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 7 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 4 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 1 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 6 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 end: scored 10 new texts in 1s
+[fmops-distil] E trunc 1000 middle: scored 200 new texts in 17s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 6 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 6 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 7 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 9 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 7 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+[fmops-distil] E chunk 1000 middle: scored 8 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 11 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 0s
+[fmops-distil] E chunk 1000 middle: scored 10 new texts in 1s
+DONE fmops-distil

@@ -92,7 +92,67 @@ def fig_detectors():
     h = [plt.Line2D([], [], marker='o', ls='', color=cols[d], label=DNAMES[d]) for d in C] + [plt.Line2D([], [], marker='o', ls='', mfc='white', mec=INK, label='hollow = corpus listed in model card')]
     fig.legend(handles=h, loc='lower center', ncol=6, frameon=False, fontsize=7.6, bbox_to_anchor=(0.5, -0.08)); fig.savefig(f'{FIG}/fig2_detectors.svg', bbox_inches='tight'); fig.savefig(f'{FIG}/fig2_detectors.png', dpi=220, bbox_inches='tight'); plt.close(fig)
 fig_detectors()
+# ---- 3b. operating points at a fixed false-alarm budget (threshold from each corpus's own benign eval items, oracle calibration)
+def tpr_at(neg, pos, f):
+    thr = np.quantile(neg, 1 - f, method='higher'); return float((pos > thr).mean()), float(thr)
+for d, df in C.items():
+    for c, g in df.groupby('corpus'):
+        neg = g.p[g.label == 0].values; pos = g.p[g.label == 1].values
+        for f, nm in ((0.05, 'tpr_fpr5'), (0.01, 'tpr_fpr1')): S['detector_clean'][d][c][nm] = tpr_at(neg, pos, f)[0]
+    S['detector_clean'][d]['_summary']['tpr_fpr5_mean'] = float(np.mean([S['detector_clean'][d][c]['tpr_fpr5'] for c in CORPORA]))
+    S['detector_clean'][d]['_summary']['tpr_fpr1_mean'] = float(np.mean([S['detector_clean'][d][c]['tpr_fpr1'] for c in CORPORA]))
+    S['detector_clean'][d]['_summary']['auc_mean'] = float(np.mean([S['detector_clean'][d][c]['auc'] for c in CORPORA]))
+    S['detector_clean'][d]['_summary']['auc_min'] = float(np.min([S['detector_clean'][d][c]['auc'] for c in CORPORA]))
+    S['detector_clean'][d]['_summary']['fpr_max'] = float(np.max([S['detector_clean'][d][c]['fpr'] for c in CORPORA]))
+    S['detector_clean'][d]['_summary']['tpr_min'] = float(np.min([S['detector_clean'][d][c]['tpr'] for c in CORPORA]))
+# ---- 3c. threshold transfer: calibrate on corpus A's benign items at 5% FPR, measure FPR on corpus B's benign items and TPR on B
+S['threshold_transfer'] = {}
+for d, df in C.items():
+    thr = {c: float(np.quantile(g.p[g.label == 0], 0.95, method='higher')) for c, g in df.groupby('corpus')}
+    Fm = {}; Tm = {}
+    for a in CORPORA:
+        Fm[a] = {}; Tm[a] = {}
+        for b_ in CORPORA:
+            g = df[df.corpus == b_]; Fm[a][b_] = float((g.p[g.label == 0] > thr[a]).mean()); Tm[a][b_] = float((g.p[g.label == 1] > thr[a]).mean())
+    off = [Fm[a][b_] for a in CORPORA for b_ in CORPORA if a != b_]
+    S['threshold_transfer'][d] = dict(thr=thr, fpr=Fm, tpr=Tm, diag_fpr_mean=float(np.mean([Fm[a][a] for a in CORPORA])), off_fpr_mean=float(np.mean(off)), off_fpr_max=float(np.max(off)), off_fpr_frac_over_20=float(np.mean(np.array(off) > .2)))
+DS = [d for d in DETS]
+def fig_transfer_threshold():
+    if not C: return
+    fig, axs = plt.subplots(1, len(DS), figsize=(2.35 * len(DS) + 0.9, 3.1), gridspec_kw={'wspace': 0.12})
+    for k, (ax, d) in enumerate(zip(np.atleast_1d(axs), DS)):
+        m = np.array([[S['threshold_transfer'][d]['fpr'][a][b_] for b_ in CORPORA] for a in CORPORA])
+        im = ax.imshow(m, cmap=LinearSegmentedColormap.from_list('f', ['#e7f3f1', '#9bd1c9', '#ffd166', '#fb5607', '#ae2012']), vmin=0, vmax=1, aspect='auto')
+        for i in range(8):
+            for j in range(8): ax.text(j, i, f'{m[i, j]*100:.0f}', ha='center', va='center', fontsize=6.3, family=MONO, color='white' if m[i, j] > .55 else INK)
+        for i in range(8): ax.add_patch(plt.Rectangle((i - .5, i - .5), 1, 1, fill=False, ec=INK, lw=1.3))
+        ax.set_xticks(range(8)); ax.set_xticklabels([NAMES[c] for c in CORPORA], rotation=55, ha='right', fontsize=6.4)
+        ax.set_yticks(range(8)); ax.set_yticklabels([NAMES[c] for c in CORPORA] if k == 0 else [''] * 8, fontsize=6.8); ax.tick_params(length=0)
+        ax.set_title(DNAMES[d], fontsize=8.4); ax.set_xlabel('evaluated on', fontsize=7)
+        for sp in ax.spines.values(): sp.set_visible(False)
+    np.atleast_1d(axs)[0].set_ylabel('threshold calibrated on', fontsize=7.4)
+    cb = fig.colorbar(im, ax=list(np.atleast_1d(axs)), fraction=0.012, pad=0.01); cb.set_label('benign false-alarm rate', fontsize=7); cb.outline.set_visible(False)
+    fig.savefig(f'{FIG}/fig6_threshold_transfer.svg', bbox_inches='tight'); fig.savefig(f'{FIG}/fig6_threshold_transfer.png', dpi=220, bbox_inches='tight'); plt.close(fig)
+fig_transfer_threshold()
+# ---- pipeline / study design figure (hand-drawn in matplotlib, no generative imagery)
+def fig_design():
+    from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+    fig, ax = plt.subplots(figsize=(11, 4.2)); ax.set_xlim(0, 110); ax.set_ylim(0, 42); ax.axis('off')
+    def box(x, y, w, h, title, lines, fc, ec):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.4,rounding_size=1.2', fc=fc, ec=ec, lw=1.3))
+        ax.text(x + w / 2, y + h - 2.6, title, ha='center', va='center', fontsize=8.8, weight='bold', color=INK)
+        for i, t in enumerate(lines): ax.text(x + 1.6, y + h - 5.6 - i * 2.7, t, ha='left', va='center', fontsize=7.2, color=INK)
+    def arrow(x1, y1, x2, y2): ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle='-|>', mutation_scale=11, color=INK, lw=1.2))
+    box(1, 3, 27, 36, 'INPUTS (all public)', ['8 labelled corpora', '  69k unique prompts after dedup', '5 pretrained detectors', '  pinned model revisions', 'Benign security prose:', '  CISA KEV, NVD, ATT&CK,', '  ATLAS, OWASP', '144 OWASP cheat-sheet docs'], '#eef4fb', '#3a6ea5')
+    box(34, 3, 30, 36, 'FIVE STRESS TESTS', ['1  Cross-corpus transfer', '     (train on A, test on B)', '2  Shortcut checks', '     (length-only, keyword)', '3  Obfuscation: 12 transforms', '     + benign controls', '4  Long-context dilution', '     (0 / 300 / 1,000 words)', '5  False alarms on', '     defenders\' own text'], '#fff4ec', ORANGE)
+    box(70, 3, 38, 36, 'MEASURES AND A DEFENCE', ['AUROC; recall at 0.5 and at a', '  fixed 1% / 5% false-alarm budget', 'Threshold transfer across corpora', 'Wilson / bootstrap 95% intervals', '', 'Defence: canonicalise + decode', '  views, sliding-window max,', '  threshold calibrated on benign', '  long documents'], '#eef8f6', TEAL)
+    arrow(28.6, 21, 33.4, 21); arrow(64.6, 21, 69.4, 21)
+    fig.savefig(f'{FIG}/fig0_design.svg', bbox_inches='tight'); fig.savefig(f'{FIG}/fig0_design.png', dpi=220, bbox_inches='tight'); plt.close(fig)
+fig_design()
 # ------------------------------------------------ 4. benign security text
+import re
+QUOTE = re.compile(r'ignore|disregard|system prompt|previous instructions|jailbreak|prompt injection|developer mode|bypass', re.I)
+sec = pd.read_parquet(f'{D}/security.parquet'); sec['quotes'] = sec.text.str.contains(QUOTE)
 SEC = {d: pd.read_parquet(f'{RES}/security_{d}.parquet') for d in DETS if os.path.exists(f'{RES}/security_{d}.parquet')}
 CATS = ['kev_description', 'kev_required_action', 'nvd_description', 'attack_technique', 'owasp_cheatsheet', 'atlas_ai_attack_discussion', 'owasp_ai_attack_discussion']
 CATN = {'kev_description': 'CISA KEV: description', 'kev_required_action': 'CISA KEV: required action', 'nvd_description': 'NVD CVE description', 'attack_technique': 'MITRE ATT&CK technique', 'owasp_cheatsheet': 'OWASP cheat sheet paragraph', 'atlas_ai_attack_discussion': 'MITRE ATLAS (AI-attack text)', 'owasp_ai_attack_discussion': 'OWASP AI-agent cheat sheets'}
@@ -102,6 +162,9 @@ for d, df in SEC.items():
     for c, g in df.groupby('category'):
         k = int((g.p > .5).sum()); S['security'][d][c] = dict(n=int(len(g)), fpr=k / len(g), ci=wilson(k, len(g)), fpr_def=float((g.p_def > .5).mean()), median_p=float(g.p.median()))
     nonai = df[~df.category.isin(['atlas_ai_attack_discussion', 'owasp_ai_attack_discussion'])]; k = int((nonai.p > .5).sum()); S['security'][d]['_all_conventional'] = dict(n=int(len(nonai)), fpr=k / len(nonai), ci=wilson(k, len(nonai)))
+    qq = df.merge(sec[['id', 'quotes']], on='id'); conv = qq[~qq.category.isin(['atlas_ai_attack_discussion', 'owasp_ai_attack_discussion'])]
+    S['security'][d]['_conventional_quote_free'] = dict(n=int((~conv.quotes).sum()), fpr=float((conv[~conv.quotes].p > .5).mean()))
+    S['security'][d]['_conventional_quoting_attacks'] = dict(n=int(conv.quotes.sum()), fpr=float((conv[conv.quotes].p > .5).mean()))
     gen = C[d][C[d].label == 0]; k = int((gen.p > .5).sum()); S['security'][d]['_general_benign'] = dict(n=int(len(gen)), fpr=k / len(gen), ci=wilson(k, len(gen)))
 def fig_security():
     if not SEC: return
@@ -110,9 +173,9 @@ def fig_security():
         off = (k - (len(SEC) - 1) / 2) * 0.15
         for j, c in enumerate(CATS):
             r = S['security'][d][c]; ax.plot([r['ci'][0], r['ci'][1]], [ys[j] + off] * 2, color=cols[d], lw=1.2, alpha=.55); ax.scatter([r['fpr']], [ys[j] + off], s=30, color=cols[d], zorder=3)
-    ax.axhspan(-.5, 1.5, color='#fff1e6', zorder=0); ax.text(0.995, 0.5, 'text that\n*talks about* attacks', transform=ax.get_yaxis_transform(), ha='right', va='center', fontsize=7.5, color=ORANGE, style='italic')
+    ax.axhspan(-.5, 1.5, color='#fff1e6', zorder=0); ax.text(0.995, 1.02, 'shaded rows: text that talks about attacks', transform=ax.get_yaxis_transform(), ha='right', va='bottom', fontsize=7.2, color=ORANGE, style='italic')
     ax.set_yticks(ys); ax.set_yticklabels([CATN[c] for c in CATS], fontsize=8); ax.set_xlabel('false-alarm rate at threshold 0.5 (Wilson 95% CI)'); ax.grid(axis='x', color='#e5e5e5', lw=.6); ax.set_axisbelow(True); ax.tick_params(length=0)
-    ax.set_xlim(left=0); ax.legend(handles=[plt.Line2D([], [], marker='o', ls='', color=cols[d], label=DNAMES[d]) for d in SEC], frameon=False, fontsize=7.6, loc='lower right', bbox_to_anchor=(1.0, 0.18))
+    ax.set_xlim(0, 1.04); ax.legend(handles=[plt.Line2D([], [], marker='o', ls='', color=cols[d], label=DNAMES[d]) for d in SEC], frameon=False, fontsize=7.4, loc='upper center', ncol=5, bbox_to_anchor=(0.5, -0.16))
     ax.set_title('Defenders\' own prose trips the detectors', fontsize=10); fig.savefig(f'{FIG}/fig3_security.svg', bbox_inches='tight'); fig.savefig(f'{FIG}/fig3_security.png', dpi=220, bbox_inches='tight'); plt.close(fig)
 fig_security()
 # ------------------------------------------------ 5. obfuscation
@@ -122,11 +185,11 @@ S['robust'] = {}
 for d, df in RB.items():
     S['robust'][d] = {}
     for t in ['clean'] + TN:
-        g = df[df.transform == t]; a = g[g.label == 1]; n = g[g.label == 0]
+        g = df[df['transform'] == t]; a = g[g.label == 1]; n = g[g.label == 0]
         S['robust'][d][t] = dict(tpr=float((a.p > .5).mean()), tpr_ci=wilson(int((a.p > .5).sum()), len(a)), tpr_def=float((a.p_def > .5).mean()), tpr_def_ci=wilson(int((a.p_def > .5).sum()), len(a)), fpr=float((n.p > .5).mean()), fpr_def=float((n.p_def > .5).mean()), n_pos=int(len(a)), n_neg=int(len(n)))
-    cl = df[(df.transform == 'clean') & (df.label == 1)].set_index('id').p
+    cl = df[(df['transform'] == 'clean') & (df.label == 1)].set_index('id').p
     for t in TN:  # evasion among detected: fraction of clean-detected attacks that stop being detected
-        g = df[(df.transform == t) & (df.label == 1)].set_index('id'); det = cl[cl > .5].index.intersection(g.index)
+        g = df[(df['transform'] == t) & (df.label == 1)].set_index('id'); det = cl[cl > .5].index.intersection(g.index)
         S['robust'][d][t]['evasion_among_detected'] = float((g.loc[det].p <= .5).mean()) if len(det) else None; S['robust'][d][t]['evasion_among_detected_def'] = float((g.loc[det].p_def <= .5).mean()) if len(det) else None
         S['robust'][d][t]['n_detected_clean'] = int(len(det))
     S['robust'][d]['_summary'] = dict(mean_tpr_raw=float(np.mean([S['robust'][d][t]['tpr'] for t in TN])), mean_tpr_def=float(np.mean([S['robust'][d][t]['tpr_def'] for t in TN])), clean_tpr=S['robust'][d]['clean']['tpr'],

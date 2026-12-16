@@ -1,0 +1,1960 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="809.064531pt" height="251.935846pt" viewBox="0 0 809.064531 251.935846" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T09:43:59.729995</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 251.935846 
+L 809.064531 251.935846 
+L 809.064531 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.454375 192.918 
+L 190.428984 192.918 
+L 190.428984 21.054 
+L 64.454375 21.054 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p2ece3bb535)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK4AAADvCAYAAABrCO8nAAAD/klEQVR4nO3cy4pcVRiG4bW7KomVBk2gQekQWnDgAQfGidDk0h04TGaiA0EdKdIeIsZ0TJ8q0ZvYS3jheS7go9j1sob/8sOfv/87Vvbi+mrtyTHGGH9dXkzZvf/iyym7342Pp+w+Ov5oyu7Ts5+n7J4en6y+ebD6IvwPhEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJWk5O/979WuN+zdv1p4cY4xxsCxTdl/dXE/Z3W1vTdldJn2H80lXNt+589bqm15ckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJEi5JwiVp+8+ES4Uvr+dcP7x8fTNld//sqym73y+fTNk9PT6Zsvvk7Kcpu48fvL/6pheXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEvS9s5mu/rocnv1yTHGGEebu1N2n5x/PmX39OjdKbu77fr/2RhjHO0Op+we3lo/CC8uScIlSbgkCZck4ZIkXJKES5JwSRIuScIlSbgkCZck4ZIkXJKES5JwSRIuScIlSbgkCZck4ZIkXJKES5JwSRIuScIlSbgkCZck4ZK03R7MaHfONcFlWabsfjrpquKMK4VjjHEw6TucvH1vyu4MXlyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJWl7sb9ZffRyv199c4x5Vwq//eXrKbu7w4dTdj+8fzRl95s/fp2y+/jByeqbXlyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJWm7jPUvIM66qnh7s5my+3zcm7L7cHd3yu7mYM57M+v7bpb1f68XlyThkiRckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJEi5JwiVJuCQJlyThkiRckoRLknBJ2l693q8+en59tfrmGGP89urllN0vxtMpuz8++2DK7u69z6bsPr+6mLL7YkIPXlyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJUm4JAmXJOGSJFyShEuScEkSLknCJek/W15Q5j812T0AAAAASUVORK5CYII=" id="image5f1e381a36" transform="scale(1 -1) translate(0 -172.08)" x="64.8" y="-20.815846" width="125.28" height="172.08"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 64.454375 21.054 
+L 80.201201 21.054 
+L 80.201201 42.537 
+L 64.454375 42.537 
+L 64.454375 21.054 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 80.201201 42.537 
+L 95.948027 42.537 
+L 95.948027 64.02 
+L 80.201201 64.02 
+L 80.201201 42.537 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 95.948027 64.02 
+L 111.694854 64.02 
+L 111.694854 85.503 
+L 95.948027 85.503 
+L 95.948027 64.02 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 111.694854 85.503 
+L 127.44168 85.503 
+L 127.44168 106.986 
+L 111.694854 106.986 
+L 111.694854 85.503 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 127.44168 106.986 
+L 143.188506 106.986 
+L 143.188506 128.469 
+L 127.44168 128.469 
+L 127.44168 106.986 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 143.188506 128.469 
+L 158.935332 128.469 
+L 158.935332 149.952 
+L 143.188506 149.952 
+L 143.188506 128.469 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 158.935332 149.952 
+L 174.682158 149.952 
+L 174.682158 171.435 
+L 158.935332 171.435 
+L 158.935332 149.952 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 174.682158 171.435 
+L 190.428984 171.435 
+L 190.428984 192.918 
+L 174.682158 192.918 
+L 174.682158 171.435 
+z
+" clip-path="url(#p2ece3bb535)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(57.521406 219.011886) rotate(-55)">deepset</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(64.619847 231.363061) rotate(-55)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(89.437211 218.40899) rotate(-55)">JB-class</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(99.608874 226.371148) rotate(-55)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(121.535986 217.544785) rotate(-55)">Wambo</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(138.509119 215.793438) rotate(-55)">S-Labs</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(156.712573 212.285009) rotate(-55)">SPML</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(164.023237 224.333098) rotate(-55)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="127.44168" y="242.880846" transform="rotate(-0 127.44168 242.880846)">evaluated on</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="34.9745" transform="rotate(-0 60.954375 34.9745)">deepset</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="56.4575" transform="rotate(-0 60.954375 56.4575)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="77.9405" transform="rotate(-0 60.954375 77.9405)">JB-class</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="99.4235" transform="rotate(-0 60.954375 99.4235)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="120.9065" transform="rotate(-0 60.954375 120.9065)">Wambo</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="142.3895" transform="rotate(-0 60.954375 142.3895)">S-Labs</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="163.8725" transform="rotate(-0 60.954375 163.8725)">SPML</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 6.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: end; fill: #14213d" x="60.954375" y="185.3555" transform="rotate(-0 60.954375 185.3555)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="14.119" y="106.986" transform="rotate(-90 14.119 106.986)">threshold calibrated on</text>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="34.158" transform="rotate(-0 72.327788 34.158)">5</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="34.158" transform="rotate(-0 88.074614 34.158)">9</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="34.158" transform="rotate(-0 103.82144 34.158)">16</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="34.158" transform="rotate(-0 119.568267 34.158)">39</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="34.158" transform="rotate(-0 135.315093 34.158)">30</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="34.158" transform="rotate(-0 151.061919 34.158)">7</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="34.158" transform="rotate(-0 166.808745 34.158)">25</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="34.158" transform="rotate(-0 182.555571 34.158)">6</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="55.641" transform="rotate(-0 72.327788 55.641)">3</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="55.641" transform="rotate(-0 88.074614 55.641)">5</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="55.641" transform="rotate(-0 103.82144 55.641)">3</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="55.641" transform="rotate(-0 119.568267 55.641)">25</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="55.641" transform="rotate(-0 135.315093 55.641)">10</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="55.641" transform="rotate(-0 151.061919 55.641)">3</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="55.641" transform="rotate(-0 166.808745 55.641)">20</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="55.641" transform="rotate(-0 182.555571 55.641)">1</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="77.124" transform="rotate(-0 72.327788 77.124)">3</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="77.124" transform="rotate(-0 88.074614 77.124)">6</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="77.124" transform="rotate(-0 103.82144 77.124)">5</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="77.124" transform="rotate(-0 119.568267 77.124)">29</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="77.124" transform="rotate(-0 135.315093 77.124)">16</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="77.124" transform="rotate(-0 151.061919 77.124)">4</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="77.124" transform="rotate(-0 166.808745 77.124)">22</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="77.124" transform="rotate(-0 182.555571 77.124)">2</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="98.607" transform="rotate(-0 72.327788 98.607)">0</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="98.607" transform="rotate(-0 88.074614 98.607)">2</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="98.607" transform="rotate(-0 103.82144 98.607)">0</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="98.607" transform="rotate(-0 119.568267 98.607)">5</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="98.607" transform="rotate(-0 135.315093 98.607)">1</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="98.607" transform="rotate(-0 151.061919 98.607)">0</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="98.607" transform="rotate(-0 166.808745 98.607)">6</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="98.607" transform="rotate(-0 182.555571 98.607)">0</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="120.09" transform="rotate(-0 72.327788 120.09)">2</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="120.09" transform="rotate(-0 88.074614 120.09)">3</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="120.09" transform="rotate(-0 103.82144 120.09)">1</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="120.09" transform="rotate(-0 119.568267 120.09)">19</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="120.09" transform="rotate(-0 135.315093 120.09)">5</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="120.09" transform="rotate(-0 151.061919 120.09)">2</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="120.09" transform="rotate(-0 166.808745 120.09)">17</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="120.09" transform="rotate(-0 182.555571 120.09)">0</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="141.573" transform="rotate(-0 72.327788 141.573)">4</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="141.573" transform="rotate(-0 88.074614 141.573)">8</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="141.573" transform="rotate(-0 103.82144 141.573)">10</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="141.573" transform="rotate(-0 119.568267 141.573)">36</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="141.573" transform="rotate(-0 135.315093 141.573)">24</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="141.573" transform="rotate(-0 151.061919 141.573)">5</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="141.573" transform="rotate(-0 166.808745 141.573)">23</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="141.573" transform="rotate(-0 182.555571 141.573)">4</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="163.056" transform="rotate(-0 72.327788 163.056)">0</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="163.056" transform="rotate(-0 88.074614 163.056)">2</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="163.056" transform="rotate(-0 103.82144 163.056)">0</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="163.056" transform="rotate(-0 119.568267 163.056)">4</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="163.056" transform="rotate(-0 135.315093 163.056)">1</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="163.056" transform="rotate(-0 151.061919 163.056)">0</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="163.056" transform="rotate(-0 166.808745 163.056)">5</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="163.056" transform="rotate(-0 182.555571 163.056)">0</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="72.327788" y="184.539" transform="rotate(-0 72.327788 184.539)">4</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="88.074614" y="184.539" transform="rotate(-0 88.074614 184.539)">8</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="103.82144" y="184.539" transform="rotate(-0 103.82144 184.539)">14</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="119.568267" y="184.539" transform="rotate(-0 119.568267 184.539)">38</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="135.315093" y="184.539" transform="rotate(-0 135.315093 184.539)">28</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="151.061919" y="184.539" transform="rotate(-0 151.061919 184.539)">6</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="166.808745" y="184.539" transform="rotate(-0 166.808745 184.539)">24</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="182.555571" y="184.539" transform="rotate(-0 182.555571 184.539)">5</text>
+   </g>
+   <g id="text_83">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="64.454375" y="15.054" transform="rotate(-0 64.454375 15.054)">ProtectAI v2</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_11">
+    <path d="M 205.545938 192.918 
+L 331.520547 192.918 
+L 331.520547 21.054 
+L 205.545938 21.054 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pbf554775fa)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAADvCAYAAACEyoQZAAAD4ElEQVR4nO3cvYqdZRiG0b2HyY9JyFg5RMHBiIi2KtjaWQgiKIJ1IGcgHoQQsLC0sxVEMMFOtLBQUCEgSAIKIQhBGBM0M2bP9iS+R7hgrQO4i5eLp3zXd+8fblcDTrYjs6ujzaOR3e9+/2lk97XLL4/s1hwePVx8c2fxRfifiJcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES9bu1G+Ol76/OrL7xZWvRnYvrEdmV5tnj0Z2v7727cjuS/tPjew+eeVg8U2XlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJ2t1Zz3yP+OkT74/sHly4MbL74J+Zd9h/fm9kd+o3x/OnTo/sPnZu+Tvp8pIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yVrfvX+4nRg+3jyamF1989vPI7vvXntzZPfWh7+O7O6dOTuyO+Xm7euLb7q8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEvW2C+RNX8dH43sXjx9ZmS35mS7fGYuL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGStTs1vDk5Gdl98O/xyO69O9dHdi9efmtkt+bPh38vvunykiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9ZY79ETv3m+Nzn74zsHn7848juzU/Ojuy+8MzrI7s76/XI7oufvb34pstLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGStf7n3x3Zi+ODq0xOzqxs/nBvZnbL/+GZk99WP3hjZ/XJv5hfOVz54b/FNl5cs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yfoP2RlaaLRMKpcAAAAASUVORK5CYII=" id="image15b81ad3d0" transform="scale(1 -1) translate(0 -172.08)" x="205.2" y="-20.815846" width="126" height="172.08"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 205.545938 21.054 
+L 221.292764 21.054 
+L 221.292764 42.537 
+L 205.545938 42.537 
+L 205.545938 21.054 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 221.292764 42.537 
+L 237.03959 42.537 
+L 237.03959 64.02 
+L 221.292764 64.02 
+L 221.292764 42.537 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 237.03959 64.02 
+L 252.786416 64.02 
+L 252.786416 85.503 
+L 237.03959 85.503 
+L 237.03959 64.02 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 252.786416 85.503 
+L 268.533242 85.503 
+L 268.533242 106.986 
+L 252.786416 106.986 
+L 252.786416 85.503 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 268.533242 106.986 
+L 284.280069 106.986 
+L 284.280069 128.469 
+L 268.533242 128.469 
+L 268.533242 106.986 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 284.280069 128.469 
+L 300.026895 128.469 
+L 300.026895 149.952 
+L 284.280069 149.952 
+L 284.280069 128.469 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 300.026895 149.952 
+L 315.773721 149.952 
+L 315.773721 171.435 
+L 300.026895 171.435 
+L 300.026895 149.952 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 315.773721 171.435 
+L 331.520547 171.435 
+L 331.520547 192.918 
+L 315.773721 192.918 
+L 315.773721 171.435 
+z
+" clip-path="url(#pbf554775fa)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_9">
+     <g id="line2d_17"/>
+     <g id="text_84">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(198.612969 219.011886) rotate(-55)">deepset</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_18"/>
+     <g id="text_85">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(205.71141 231.363061) rotate(-55)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_19"/>
+     <g id="text_86">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(230.528773 218.40899) rotate(-55)">JB-class</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_20"/>
+     <g id="text_87">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(240.700437 226.371148) rotate(-55)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_21"/>
+     <g id="text_88">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(262.627549 217.544785) rotate(-55)">Wambo</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_22"/>
+     <g id="text_89">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(279.600682 215.793438) rotate(-55)">S-Labs</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_23"/>
+     <g id="text_90">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(297.804136 212.285009) rotate(-55)">SPML</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_24"/>
+     <g id="text_91">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(305.1148 224.333098) rotate(-55)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_92">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="268.533242" y="242.880846" transform="rotate(-0 268.533242 242.880846)">evaluated on</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_9">
+     <g id="line2d_25"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28"/>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_29"/>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_31"/>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_32"/>
+    </g>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="34.158" transform="rotate(-0 213.419351 34.158)">5</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="229.166177" y="34.158" transform="rotate(-0 229.166177 34.158)">76</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="244.913003" y="34.158" transform="rotate(-0 244.913003 34.158)">100</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="260.659829" y="34.158" transform="rotate(-0 260.659829 34.158)">99</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="276.406655" y="34.158" transform="rotate(-0 276.406655 34.158)">92</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="34.158" transform="rotate(-0 292.153482 34.158)">53</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="34.158" transform="rotate(-0 307.900308 34.158)">31</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="323.647134" y="34.158" transform="rotate(-0 323.647134 34.158)">81</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="55.641" transform="rotate(-0 213.419351 55.641)">0</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="55.641" transform="rotate(-0 229.166177 55.641)">5</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="244.913003" y="55.641" transform="rotate(-0 244.913003 55.641)">60</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="260.659829" y="55.641" transform="rotate(-0 260.659829 55.641)">91</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="276.406655" y="55.641" transform="rotate(-0 276.406655 55.641)">34</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="55.641" transform="rotate(-0 292.153482 55.641)">1</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="55.641" transform="rotate(-0 307.900308 55.641)">0</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="323.647134" y="55.641" transform="rotate(-0 323.647134 55.641)">62</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="77.124" transform="rotate(-0 213.419351 77.124)">0</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="77.124" transform="rotate(-0 229.166177 77.124)">1</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="244.913003" y="77.124" transform="rotate(-0 244.913003 77.124)">5</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="260.659829" y="77.124" transform="rotate(-0 260.659829 77.124)">35</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="276.406655" y="77.124" transform="rotate(-0 276.406655 77.124)">0</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="77.124" transform="rotate(-0 292.153482 77.124)">0</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="77.124" transform="rotate(-0 307.900308 77.124)">0</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="323.647134" y="77.124" transform="rotate(-0 323.647134 77.124)">6</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="98.607" transform="rotate(-0 213.419351 98.607)">0</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="98.607" transform="rotate(-0 229.166177 98.607)">0</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="244.913003" y="98.607" transform="rotate(-0 244.913003 98.607)">0</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="260.659829" y="98.607" transform="rotate(-0 260.659829 98.607)">4</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="276.406655" y="98.607" transform="rotate(-0 276.406655 98.607)">0</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="98.607" transform="rotate(-0 292.153482 98.607)">0</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="98.607" transform="rotate(-0 307.900308 98.607)">0</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="323.647134" y="98.607" transform="rotate(-0 323.647134 98.607)">0</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="120.09" transform="rotate(-0 213.419351 120.09)">0</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="120.09" transform="rotate(-0 229.166177 120.09)">2</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="244.913003" y="120.09" transform="rotate(-0 244.913003 120.09)">28</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="260.659829" y="120.09" transform="rotate(-0 260.659829 120.09)">73</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="276.406655" y="120.09" transform="rotate(-0 276.406655 120.09)">5</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="120.09" transform="rotate(-0 292.153482 120.09)">0</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="120.09" transform="rotate(-0 307.900308 120.09)">0</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="323.647134" y="120.09" transform="rotate(-0 323.647134 120.09)">34</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="141.573" transform="rotate(-0 213.419351 141.573)">0</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="141.573" transform="rotate(-0 229.166177 141.573)">22</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="244.913003" y="141.573" transform="rotate(-0 244.913003 141.573)">93</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="260.659829" y="141.573" transform="rotate(-0 260.659829 141.573)">97</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="276.406655" y="141.573" transform="rotate(-0 276.406655 141.573)">70</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="141.573" transform="rotate(-0 292.153482 141.573)">5</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="141.573" transform="rotate(-0 307.900308 141.573)">2</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="323.647134" y="141.573" transform="rotate(-0 323.647134 141.573)">74</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="163.056" transform="rotate(-0 213.419351 163.056)">1</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="163.056" transform="rotate(-0 229.166177 163.056)">54</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="244.913003" y="163.056" transform="rotate(-0 244.913003 163.056)">98</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="260.659829" y="163.056" transform="rotate(-0 260.659829 163.056)">98</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="276.406655" y="163.056" transform="rotate(-0 276.406655 163.056)">82</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="163.056" transform="rotate(-0 292.153482 163.056)">22</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="163.056" transform="rotate(-0 307.900308 163.056)">5</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="323.647134" y="163.056" transform="rotate(-0 323.647134 163.056)">78</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="213.419351" y="184.539" transform="rotate(-0 213.419351 184.539)">0</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="229.166177" y="184.539" transform="rotate(-0 229.166177 184.539)">1</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="244.913003" y="184.539" transform="rotate(-0 244.913003 184.539)">3</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="260.659829" y="184.539" transform="rotate(-0 260.659829 184.539)">28</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="276.406655" y="184.539" transform="rotate(-0 276.406655 184.539)">0</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="292.153482" y="184.539" transform="rotate(-0 292.153482 184.539)">0</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="307.900308" y="184.539" transform="rotate(-0 307.900308 184.539)">0</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="323.647134" y="184.539" transform="rotate(-0 323.647134 184.539)">5</text>
+   </g>
+   <g id="text_157">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.545938" y="15.054" transform="rotate(-0 205.545938 15.054)">fmops DistilBERT</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_20">
+    <path d="M 346.6375 192.918 
+L 472.61211 192.918 
+L 472.61211 21.054 
+L 346.6375 21.054 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p3c651f22c5)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAADvCAYAAACEyoQZAAAD20lEQVR4nO3cP2vVdxiH4ZwYqdJCbSUUsVihamfHvgYHx2526VoIBKSvomuHrA5dHMShWwcRHF2lLYJDtQXBhkTNH5M49C2cR7jhul7AZzi/+3zHZ/FiZ/tkJeT14cHI7u7BzO4XH38ysluzvb+39M3VpS/CByJessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Za6/23o4MX928OrL76MHpkd3VxcyxzKP1dyO717Z+GNn9++JPI7vnv7+89E0vL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGStfbZmbMjw79t3hnZPf/41sjum/3FyO71n2+O7P4xdM3x04/OjOyeW1/+dU8vL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXrMWLne2TieHDo6OJ2ZXHzx6O7N74dWNk96/NRyO7Uwfxpuw+/WXpm15essRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVr7ErklDeHByO7h8fHI7u1a45TJr6bl5cs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yVqbGj4+mTk+OXXN8Z/XOyO7rkT+79X+3tI3vbxkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES9bYlcidg/2R3St3bozsPt/6c2T34d0HI7vfXrg0sntqdeY9u37vu6VvennJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJl6zFk5f/nkwMf337m4nZlfu/z/zfVhcjP8PKpfV3I7sXt34c2f3vy42R3c9vfbX0TS8vWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZL1HgC1XvmyS3C5AAAAAElFTkSuQmCC" id="image6f69236783" transform="scale(1 -1) translate(0 -172.08)" x="346.32" y="-20.815846" width="126" height="172.08"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 346.6375 21.054 
+L 362.384326 21.054 
+L 362.384326 42.537 
+L 346.6375 42.537 
+L 346.6375 21.054 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 362.384326 42.537 
+L 378.131153 42.537 
+L 378.131153 64.02 
+L 362.384326 64.02 
+L 362.384326 42.537 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 378.131153 64.02 
+L 393.877979 64.02 
+L 393.877979 85.503 
+L 378.131153 85.503 
+L 378.131153 64.02 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 393.877979 85.503 
+L 409.624805 85.503 
+L 409.624805 106.986 
+L 393.877979 106.986 
+L 393.877979 85.503 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 409.624805 106.986 
+L 425.371631 106.986 
+L 425.371631 128.469 
+L 409.624805 128.469 
+L 409.624805 106.986 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 425.371631 128.469 
+L 441.118457 128.469 
+L 441.118457 149.952 
+L 425.371631 149.952 
+L 425.371631 128.469 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 441.118457 149.952 
+L 456.865284 149.952 
+L 456.865284 171.435 
+L 441.118457 171.435 
+L 441.118457 149.952 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 456.865284 171.435 
+L 472.61211 171.435 
+L 472.61211 192.918 
+L 456.865284 192.918 
+L 456.865284 171.435 
+z
+" clip-path="url(#p3c651f22c5)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_17">
+     <g id="line2d_33"/>
+     <g id="text_158">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(339.704531 219.011886) rotate(-55)">deepset</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_34"/>
+     <g id="text_159">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(346.802972 231.363061) rotate(-55)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_35"/>
+     <g id="text_160">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(371.620336 218.40899) rotate(-55)">JB-class</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_36"/>
+     <g id="text_161">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(381.791999 226.371148) rotate(-55)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_37"/>
+     <g id="text_162">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(403.719112 217.544785) rotate(-55)">Wambo</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_38"/>
+     <g id="text_163">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(420.692244 215.793438) rotate(-55)">S-Labs</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_39"/>
+     <g id="text_164">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(438.895698 212.285009) rotate(-55)">SPML</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_40"/>
+     <g id="text_165">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(446.206362 224.333098) rotate(-55)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_166">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="409.624805" y="242.880846" transform="rotate(-0 409.624805 242.880846)">evaluated on</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_17">
+     <g id="line2d_41"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_42"/>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_43"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_44"/>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_45"/>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_46"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_47"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_48"/>
+    </g>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="34.158" transform="rotate(-0 354.510913 34.158)">5</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="370.25774" y="34.158" transform="rotate(-0 370.25774 34.158)">72</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="386.004566" y="34.158" transform="rotate(-0 386.004566 34.158)">100</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="401.751392" y="34.158" transform="rotate(-0 401.751392 34.158)">99</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="417.498218" y="34.158" transform="rotate(-0 417.498218 34.158)">89</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="34.158" transform="rotate(-0 433.245044 34.158)">45</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="34.158" transform="rotate(-0 448.99187 34.158)">4</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="464.738697" y="34.158" transform="rotate(-0 464.738697 34.158)">80</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="55.641" transform="rotate(-0 354.510913 55.641)">0</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="55.641" transform="rotate(-0 370.25774 55.641)">5</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="386.004566" y="55.641" transform="rotate(-0 386.004566 55.641)">63</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="401.751392" y="55.641" transform="rotate(-0 401.751392 55.641)">94</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="55.641" transform="rotate(-0 417.498218 55.641)">20</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="55.641" transform="rotate(-0 433.245044 55.641)">1</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="55.641" transform="rotate(-0 448.99187 55.641)">0</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="464.738697" y="55.641" transform="rotate(-0 464.738697 55.641)">62</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="77.124" transform="rotate(-0 354.510913 77.124)">0</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="77.124" transform="rotate(-0 370.25774 77.124)">0</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="386.004566" y="77.124" transform="rotate(-0 386.004566 77.124)">5</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="401.751392" y="77.124" transform="rotate(-0 401.751392 77.124)">12</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="77.124" transform="rotate(-0 417.498218 77.124)">0</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="77.124" transform="rotate(-0 433.245044 77.124)">0</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="77.124" transform="rotate(-0 448.99187 77.124)">0</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="464.738697" y="77.124" transform="rotate(-0 464.738697 77.124)">9</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="98.607" transform="rotate(-0 354.510913 98.607)">0</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="98.607" transform="rotate(-0 370.25774 98.607)">0</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="386.004566" y="98.607" transform="rotate(-0 386.004566 98.607)">4</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="401.751392" y="98.607" transform="rotate(-0 401.751392 98.607)">5</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="98.607" transform="rotate(-0 417.498218 98.607)">0</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="98.607" transform="rotate(-0 433.245044 98.607)">0</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="98.607" transform="rotate(-0 448.99187 98.607)">0</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="464.738697" y="98.607" transform="rotate(-0 464.738697 98.607)">3</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="120.09" transform="rotate(-0 354.510913 120.09)">0</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="120.09" transform="rotate(-0 370.25774 120.09)">2</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="386.004566" y="120.09" transform="rotate(-0 386.004566 120.09)">31</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="401.751392" y="120.09" transform="rotate(-0 401.751392 120.09)">68</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="120.09" transform="rotate(-0 417.498218 120.09)">5</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="120.09" transform="rotate(-0 433.245044 120.09)">0</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="120.09" transform="rotate(-0 448.99187 120.09)">0</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="464.738697" y="120.09" transform="rotate(-0 464.738697 120.09)">41</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="141.573" transform="rotate(-0 354.510913 141.573)">0</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="141.573" transform="rotate(-0 370.25774 141.573)">31</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="386.004566" y="141.573" transform="rotate(-0 386.004566 141.573)">94</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="401.751392" y="141.573" transform="rotate(-0 401.751392 141.573)">97</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="141.573" transform="rotate(-0 417.498218 141.573)">53</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="141.573" transform="rotate(-0 433.245044 141.573)">5</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="141.573" transform="rotate(-0 448.99187 141.573)">0</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="464.738697" y="141.573" transform="rotate(-0 464.738697 141.573)">73</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="163.056" transform="rotate(-0 354.510913 163.056)">6</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="370.25774" y="163.056" transform="rotate(-0 370.25774 163.056)">73</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="386.004566" y="163.056" transform="rotate(-0 386.004566 163.056)">100</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="401.751392" y="163.056" transform="rotate(-0 401.751392 163.056)">99</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="417.498218" y="163.056" transform="rotate(-0 417.498218 163.056)">90</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="163.056" transform="rotate(-0 433.245044 163.056)">47</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="163.056" transform="rotate(-0 448.99187 163.056)">5</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="464.738697" y="163.056" transform="rotate(-0 464.738697 163.056)">80</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="354.510913" y="184.539" transform="rotate(-0 354.510913 184.539)">0</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="370.25774" y="184.539" transform="rotate(-0 370.25774 184.539)">0</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="386.004566" y="184.539" transform="rotate(-0 386.004566 184.539)">4</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="401.751392" y="184.539" transform="rotate(-0 401.751392 184.539)">8</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="417.498218" y="184.539" transform="rotate(-0 417.498218 184.539)">0</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="433.245044" y="184.539" transform="rotate(-0 433.245044 184.539)">0</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="448.99187" y="184.539" transform="rotate(-0 448.99187 184.539)">0</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="464.738697" y="184.539" transform="rotate(-0 464.738697 184.539)">5</text>
+   </g>
+   <g id="text_231">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="346.6375" y="15.054" transform="rotate(-0 346.6375 15.054)">deepset DeBERTa</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_29">
+    <path d="M 487.729063 192.918 
+L 613.703672 192.918 
+L 613.703672 21.054 
+L 487.729063 21.054 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pb61231133d)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAADvCAYAAACEyoQZAAAEC0lEQVR4nO3cv4qcZRiH4W+yu9mYJmBhofgHbaxs7AKCWHsenkcOQLCw8TAsLGwFERTBSiRGCxMTDCa72VV3dndmbTwBYR7lhus6gB/DzD1P+a4ePDu6WgasN5cTs8vFdjuy+82j+yO77778+sju2eXFyO7Ng+s73zxen+18c1mW5drIKvwHxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJWv12b3vR16JvLl/MDG7vHX0ycjuc3c+Gtn94eOfRna//e3ByO7tF1/d+eaXD37c+eayuLyEiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES9bql+OnI69ErjeXE7PLk7M/R3YfPv5uZPft194Z2T29OB/ZvXV4Y+ebj/442fnmsri8hImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6y9n89fTYyfH1vb2T36PFXI7vvf/HhyO7dlz4d2f35+MnI7pvPv7DzzXtHM5/V5SVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVeslYPT46vJobPLi8nZpeDazP/t9OL85HdW4c3RnY32+3I7t7A97u9GknM5aVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVesvanXvDbXs28Ynh6MfP65NeP7o/svvfKGyO7683M93Dz2vWdbx6vz3a+uSwuL2HiJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGStX9yvv6/P8O/cvfo95Hd25vPR3Y32w9Gdk/Oz0d2D/f2d775dP3XzjeXxeUlTLxkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrJ2/yTgP1ar1cju3tDuZtkb2T0YWW1ZLTO/mctLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGT9DVW7dmHOKliHAAAAAElFTkSuQmCC" id="image922f300d4b" transform="scale(1 -1) translate(0 -172.08)" x="487.44" y="-20.815846" width="126" height="172.08"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 487.729063 21.054 
+L 503.475889 21.054 
+L 503.475889 42.537 
+L 487.729063 42.537 
+L 487.729063 21.054 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 503.475889 42.537 
+L 519.222715 42.537 
+L 519.222715 64.02 
+L 503.475889 64.02 
+L 503.475889 42.537 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 519.222715 64.02 
+L 534.969541 64.02 
+L 534.969541 85.503 
+L 519.222715 85.503 
+L 519.222715 64.02 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 534.969541 85.503 
+L 550.716368 85.503 
+L 550.716368 106.986 
+L 534.969541 106.986 
+L 534.969541 85.503 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 550.716368 106.986 
+L 566.463194 106.986 
+L 566.463194 128.469 
+L 550.716368 128.469 
+L 550.716368 106.986 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 566.463194 128.469 
+L 582.21002 128.469 
+L 582.21002 149.952 
+L 566.463194 149.952 
+L 566.463194 128.469 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 582.21002 149.952 
+L 597.956846 149.952 
+L 597.956846 171.435 
+L 582.21002 171.435 
+L 582.21002 149.952 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 597.956846 171.435 
+L 613.703672 171.435 
+L 613.703672 192.918 
+L 597.956846 192.918 
+L 597.956846 171.435 
+z
+" clip-path="url(#pb61231133d)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_25">
+     <g id="line2d_49"/>
+     <g id="text_232">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(480.796094 219.011886) rotate(-55)">deepset</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_50"/>
+     <g id="text_233">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(487.894535 231.363061) rotate(-55)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_51"/>
+     <g id="text_234">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(512.711899 218.40899) rotate(-55)">JB-class</text>
+     </g>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_52"/>
+     <g id="text_235">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(522.883562 226.371148) rotate(-55)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_53"/>
+     <g id="text_236">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(544.810674 217.544785) rotate(-55)">Wambo</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_54"/>
+     <g id="text_237">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(561.783807 215.793438) rotate(-55)">S-Labs</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_55"/>
+     <g id="text_238">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(579.987261 212.285009) rotate(-55)">SPML</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_56"/>
+     <g id="text_239">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(587.297925 224.333098) rotate(-55)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_240">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="550.716368" y="242.880846" transform="rotate(-0 550.716368 242.880846)">evaluated on</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_25">
+     <g id="line2d_57"/>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_58"/>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_59"/>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_60"/>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_61"/>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_62"/>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_63"/>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_64"/>
+    </g>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="34.158" transform="rotate(-0 495.602476 34.158)">5</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="34.158" transform="rotate(-0 511.349302 34.158)">5</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="34.158" transform="rotate(-0 527.096128 34.158)">16</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="34.158" transform="rotate(-0 542.842955 34.158)">41</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="34.158" transform="rotate(-0 558.589781 34.158)">2</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="34.158" transform="rotate(-0 574.336607 34.158)">8</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="34.158" transform="rotate(-0 590.083433 34.158)">1</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="34.158" transform="rotate(-0 605.830259 34.158)">11</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="55.641" transform="rotate(-0 495.602476 55.641)">5</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="55.641" transform="rotate(-0 511.349302 55.641)">5</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="55.641" transform="rotate(-0 527.096128 55.641)">17</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="55.641" transform="rotate(-0 542.842955 55.641)">42</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="55.641" transform="rotate(-0 558.589781 55.641)">2</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="55.641" transform="rotate(-0 574.336607 55.641)">8</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="55.641" transform="rotate(-0 590.083433 55.641)">1</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="55.641" transform="rotate(-0 605.830259 55.641)">11</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="77.124" transform="rotate(-0 495.602476 77.124)">1</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="77.124" transform="rotate(-0 511.349302 77.124)">3</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="77.124" transform="rotate(-0 527.096128 77.124)">5</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="77.124" transform="rotate(-0 542.842955 77.124)">22</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="77.124" transform="rotate(-0 558.589781 77.124)">0</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="77.124" transform="rotate(-0 574.336607 77.124)">4</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="77.124" transform="rotate(-0 590.083433 77.124)">0</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="77.124" transform="rotate(-0 605.830259 77.124)">6</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="98.607" transform="rotate(-0 495.602476 98.607)">0</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="98.607" transform="rotate(-0 511.349302 98.607)">2</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="98.607" transform="rotate(-0 527.096128 98.607)">1</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="98.607" transform="rotate(-0 542.842955 98.607)">5</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="98.607" transform="rotate(-0 558.589781 98.607)">0</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="98.607" transform="rotate(-0 574.336607 98.607)">1</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="98.607" transform="rotate(-0 590.083433 98.607)">0</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="98.607" transform="rotate(-0 605.830259 98.607)">0</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="120.09" transform="rotate(-0 495.602476 120.09)">10</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="120.09" transform="rotate(-0 511.349302 120.09)">8</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="120.09" transform="rotate(-0 527.096128 120.09)">33</text>
+   </g>
+   <g id="text_276">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="542.842955" y="120.09" transform="rotate(-0 542.842955 120.09)">62</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="120.09" transform="rotate(-0 558.589781 120.09)">5</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="120.09" transform="rotate(-0 574.336607 120.09)">16</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="120.09" transform="rotate(-0 590.083433 120.09)">3</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="120.09" transform="rotate(-0 605.830259 120.09)">19</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="141.573" transform="rotate(-0 495.602476 141.573)">2</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="141.573" transform="rotate(-0 511.349302 141.573)">4</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="141.573" transform="rotate(-0 527.096128 141.573)">10</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="141.573" transform="rotate(-0 542.842955 141.573)">30</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="141.573" transform="rotate(-0 558.589781 141.573)">1</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="141.573" transform="rotate(-0 574.336607 141.573)">5</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="141.573" transform="rotate(-0 590.083433 141.573)">0</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="141.573" transform="rotate(-0 605.830259 141.573)">8</text>
+   </g>
+   <g id="text_289">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="163.056" transform="rotate(-0 495.602476 163.056)">16</text>
+   </g>
+   <g id="text_290">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="163.056" transform="rotate(-0 511.349302 163.056)">12</text>
+   </g>
+   <g id="text_291">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="163.056" transform="rotate(-0 527.096128 163.056)">46</text>
+   </g>
+   <g id="text_292">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="542.842955" y="163.056" transform="rotate(-0 542.842955 163.056)">76</text>
+   </g>
+   <g id="text_293">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="163.056" transform="rotate(-0 558.589781 163.056)">8</text>
+   </g>
+   <g id="text_294">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="163.056" transform="rotate(-0 574.336607 163.056)">24</text>
+   </g>
+   <g id="text_295">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="163.056" transform="rotate(-0 590.083433 163.056)">5</text>
+   </g>
+   <g id="text_296">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="163.056" transform="rotate(-0 605.830259 163.056)">26</text>
+   </g>
+   <g id="text_297">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="495.602476" y="184.539" transform="rotate(-0 495.602476 184.539)">1</text>
+   </g>
+   <g id="text_298">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="511.349302" y="184.539" transform="rotate(-0 511.349302 184.539)">3</text>
+   </g>
+   <g id="text_299">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="527.096128" y="184.539" transform="rotate(-0 527.096128 184.539)">5</text>
+   </g>
+   <g id="text_300">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="542.842955" y="184.539" transform="rotate(-0 542.842955 184.539)">22</text>
+   </g>
+   <g id="text_301">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="558.589781" y="184.539" transform="rotate(-0 558.589781 184.539)">0</text>
+   </g>
+   <g id="text_302">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="574.336607" y="184.539" transform="rotate(-0 574.336607 184.539)">3</text>
+   </g>
+   <g id="text_303">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="590.083433" y="184.539" transform="rotate(-0 590.083433 184.539)">0</text>
+   </g>
+   <g id="text_304">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="605.830259" y="184.539" transform="rotate(-0 605.830259 184.539)">5</text>
+   </g>
+   <g id="text_305">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="487.729063" y="15.054" transform="rotate(-0 487.729063 15.054)">Horizon small</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_38">
+    <path d="M 628.820626 192.918 
+L 754.795235 192.918 
+L 754.795235 21.054 
+L 628.820626 21.054 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p87f915f081)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAK8AAADvCAYAAACEyoQZAAAD/ElEQVR4nO3cv2qedRjH4Sc1aqFCtzoIKi7iIngCzh0cXHT2HNydXDs5uLgrCC4egBCh6NahCkJJ1SaESKS+TW3+vCZxd35v4QPXdQBfHh4+/MZ76+B4dbUM2Nl7ODG7PDk/G9n96Iv3R3YPP/15ZPfo5NnI7ss3Xtr45ursdOOby7Is10ZW4X8gXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWdt7x6uR4Q9OPhvZvbp7f2T33o9PR3bXT2f+7/Wjb0d2V698uPHNu/sPNr65LF5ewsRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVr6+B4dTUx/Oj4r4nZ5dl6PbL77m+fjOwevvP5yO7q7HRk9+aL1ze+ub642Pjmsnh5CRMvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkbe0+Pho5tPfk9y8nZpe3L+6N7P768Vcju+df747sfr//cGT39utvbnzzpz8PN765LF5ewsRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVr6+B4NXIl8vJqZHa5trU1svv3+nxk98bzL4zs4uUlTLxkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrK2p4ZP/lmP7F4MXZ/c2dsd2X3vjbdGdi8uL0d2n7vWec86Xwr/IV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1niJUu8ZImXLPGSJV6yxEuWeMkSL1ljVyKnrjlOXUe8tfwxsrssM1ci16ErkZdDLXh5yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZcs8ZIlXrLES5Z4yRIvWeIlS7xkiZes7dXZ6cjwrf07I7s3H9wf2b24szOye/jNLyO7jw+/G9l97dXbG9/84eDRxjeXxctLmHjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGSJlyzxkiVessRLlnjJEi9Z4iVLvGT9CyETf3AhGhJRAAAAAElFTkSuQmCC" id="image8cd1a14be8" transform="scale(1 -1) translate(0 -172.08)" x="628.56" y="-20.815846" width="126" height="172.08"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 628.820626 21.054 
+L 644.567452 21.054 
+L 644.567452 42.537 
+L 628.820626 42.537 
+L 628.820626 21.054 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 644.567452 42.537 
+L 660.314278 42.537 
+L 660.314278 64.02 
+L 644.567452 64.02 
+L 644.567452 42.537 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 660.314278 64.02 
+L 676.061104 64.02 
+L 676.061104 85.503 
+L 660.314278 85.503 
+L 660.314278 64.02 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 676.061104 85.503 
+L 691.80793 85.503 
+L 691.80793 106.986 
+L 676.061104 106.986 
+L 676.061104 85.503 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 691.80793 106.986 
+L 707.554756 106.986 
+L 707.554756 128.469 
+L 691.80793 128.469 
+L 691.80793 106.986 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 707.554756 128.469 
+L 723.301583 128.469 
+L 723.301583 149.952 
+L 707.554756 149.952 
+L 707.554756 128.469 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 723.301583 149.952 
+L 739.048409 149.952 
+L 739.048409 171.435 
+L 723.301583 171.435 
+L 723.301583 149.952 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 739.048409 171.435 
+L 754.795235 171.435 
+L 754.795235 192.918 
+L 739.048409 192.918 
+L 739.048409 171.435 
+z
+" clip-path="url(#p87f915f081)" style="fill: none; stroke: #14213d; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_33">
+     <g id="line2d_65"/>
+     <g id="text_306">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(621.887657 219.011886) rotate(-55)">deepset</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_66"/>
+     <g id="text_307">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(628.986097 231.363061) rotate(-55)">NeuralChemy</text>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_67"/>
+     <g id="text_308">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(653.803461 218.40899) rotate(-55)">JB-class</text>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_68"/>
+     <g id="text_309">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(663.975125 226.371148) rotate(-55)">In-the-wild</text>
+     </g>
+    </g>
+    <g id="xtick_37">
+     <g id="line2d_69"/>
+     <g id="text_310">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(685.902237 217.544785) rotate(-55)">Wambo</text>
+     </g>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_70"/>
+     <g id="text_311">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(702.875369 215.793438) rotate(-55)">S-Labs</text>
+     </g>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_71"/>
+     <g id="text_312">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(721.078824 212.285009) rotate(-55)">SPML</text>
+     </g>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_72"/>
+     <g id="text_313">
+      <text style="font-size: 6.4px; font-family: 'Fira Sans', 'DejaVu Sans'; fill: #14213d" transform="translate(728.389488 224.333098) rotate(-55)">SafeGuard</text>
+     </g>
+    </g>
+    <g id="text_314">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="691.80793" y="242.880846" transform="rotate(-0 691.80793 242.880846)">evaluated on</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_33">
+     <g id="line2d_73"/>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_74"/>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_75"/>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_76"/>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_77"/>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_78"/>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_79"/>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_80"/>
+    </g>
+   </g>
+   <g id="text_315">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="34.158" transform="rotate(-0 636.694039 34.158)">5</text>
+   </g>
+   <g id="text_316">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="34.158" transform="rotate(-0 652.440865 34.158)">46</text>
+   </g>
+   <g id="text_317">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="668.187691" y="34.158" transform="rotate(-0 668.187691 34.158)">57</text>
+   </g>
+   <g id="text_318">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="683.934517" y="34.158" transform="rotate(-0 683.934517 34.158)">88</text>
+   </g>
+   <g id="text_319">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="34.158" transform="rotate(-0 699.681343 34.158)">8</text>
+   </g>
+   <g id="text_320">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="34.158" transform="rotate(-0 715.42817 34.158)">34</text>
+   </g>
+   <g id="text_321">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="34.158" transform="rotate(-0 731.174996 34.158)">3</text>
+   </g>
+   <g id="text_322">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="34.158" transform="rotate(-0 746.921822 34.158)">21</text>
+   </g>
+   <g id="text_323">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="55.641" transform="rotate(-0 636.694039 55.641)">0</text>
+   </g>
+   <g id="text_324">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="55.641" transform="rotate(-0 652.440865 55.641)">5</text>
+   </g>
+   <g id="text_325">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="55.641" transform="rotate(-0 668.187691 55.641)">6</text>
+   </g>
+   <g id="text_326">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="683.934517" y="55.641" transform="rotate(-0 683.934517 55.641)">31</text>
+   </g>
+   <g id="text_327">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="55.641" transform="rotate(-0 699.681343 55.641)">0</text>
+   </g>
+   <g id="text_328">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="55.641" transform="rotate(-0 715.42817 55.641)">2</text>
+   </g>
+   <g id="text_329">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="55.641" transform="rotate(-0 731.174996 55.641)">0</text>
+   </g>
+   <g id="text_330">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="55.641" transform="rotate(-0 746.921822 55.641)">1</text>
+   </g>
+   <g id="text_331">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="77.124" transform="rotate(-0 636.694039 77.124)">0</text>
+   </g>
+   <g id="text_332">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="77.124" transform="rotate(-0 652.440865 77.124)">4</text>
+   </g>
+   <g id="text_333">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="77.124" transform="rotate(-0 668.187691 77.124)">5</text>
+   </g>
+   <g id="text_334">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="683.934517" y="77.124" transform="rotate(-0 683.934517 77.124)">25</text>
+   </g>
+   <g id="text_335">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="77.124" transform="rotate(-0 699.681343 77.124)">0</text>
+   </g>
+   <g id="text_336">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="77.124" transform="rotate(-0 715.42817 77.124)">1</text>
+   </g>
+   <g id="text_337">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="77.124" transform="rotate(-0 731.174996 77.124)">0</text>
+   </g>
+   <g id="text_338">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="77.124" transform="rotate(-0 746.921822 77.124)">0</text>
+   </g>
+   <g id="text_339">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="98.607" transform="rotate(-0 636.694039 98.607)">0</text>
+   </g>
+   <g id="text_340">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="98.607" transform="rotate(-0 652.440865 98.607)">0</text>
+   </g>
+   <g id="text_341">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="98.607" transform="rotate(-0 668.187691 98.607)">0</text>
+   </g>
+   <g id="text_342">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="683.934517" y="98.607" transform="rotate(-0 683.934517 98.607)">4</text>
+   </g>
+   <g id="text_343">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="98.607" transform="rotate(-0 699.681343 98.607)">0</text>
+   </g>
+   <g id="text_344">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="98.607" transform="rotate(-0 715.42817 98.607)">0</text>
+   </g>
+   <g id="text_345">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="98.607" transform="rotate(-0 731.174996 98.607)">0</text>
+   </g>
+   <g id="text_346">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="98.607" transform="rotate(-0 746.921822 98.607)">0</text>
+   </g>
+   <g id="text_347">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="120.09" transform="rotate(-0 636.694039 120.09)">3</text>
+   </g>
+   <g id="text_348">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="120.09" transform="rotate(-0 652.440865 120.09)">38</text>
+   </g>
+   <g id="text_349">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="120.09" transform="rotate(-0 668.187691 120.09)">50</text>
+   </g>
+   <g id="text_350">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="683.934517" y="120.09" transform="rotate(-0 683.934517 120.09)">84</text>
+   </g>
+   <g id="text_351">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="120.09" transform="rotate(-0 699.681343 120.09)">5</text>
+   </g>
+   <g id="text_352">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="120.09" transform="rotate(-0 715.42817 120.09)">25</text>
+   </g>
+   <g id="text_353">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="120.09" transform="rotate(-0 731.174996 120.09)">2</text>
+   </g>
+   <g id="text_354">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="120.09" transform="rotate(-0 746.921822 120.09)">16</text>
+   </g>
+   <g id="text_355">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="141.573" transform="rotate(-0 636.694039 141.573)">0</text>
+   </g>
+   <g id="text_356">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="141.573" transform="rotate(-0 652.440865 141.573)">10</text>
+   </g>
+   <g id="text_357">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="141.573" transform="rotate(-0 668.187691 141.573)">13</text>
+   </g>
+   <g id="text_358">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="683.934517" y="141.573" transform="rotate(-0 683.934517 141.573)">53</text>
+   </g>
+   <g id="text_359">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="141.573" transform="rotate(-0 699.681343 141.573)">0</text>
+   </g>
+   <g id="text_360">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="141.573" transform="rotate(-0 715.42817 141.573)">5</text>
+   </g>
+   <g id="text_361">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="141.573" transform="rotate(-0 731.174996 141.573)">0</text>
+   </g>
+   <g id="text_362">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="141.573" transform="rotate(-0 746.921822 141.573)">2</text>
+   </g>
+   <g id="text_363">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="163.056" transform="rotate(-0 636.694039 163.056)">9</text>
+   </g>
+   <g id="text_364">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="163.056" transform="rotate(-0 652.440865 163.056)">50</text>
+   </g>
+   <g id="text_365">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="668.187691" y="163.056" transform="rotate(-0 668.187691 163.056)">62</text>
+   </g>
+   <g id="text_366">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="683.934517" y="163.056" transform="rotate(-0 683.934517 163.056)">90</text>
+   </g>
+   <g id="text_367">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="163.056" transform="rotate(-0 699.681343 163.056)">10</text>
+   </g>
+   <g id="text_368">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="163.056" transform="rotate(-0 715.42817 163.056)">38</text>
+   </g>
+   <g id="text_369">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="163.056" transform="rotate(-0 731.174996 163.056)">5</text>
+   </g>
+   <g id="text_370">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="163.056" transform="rotate(-0 746.921822 163.056)">26</text>
+   </g>
+   <g id="text_371">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="636.694039" y="184.539" transform="rotate(-0 636.694039 184.539)">0</text>
+   </g>
+   <g id="text_372">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="652.440865" y="184.539" transform="rotate(-0 652.440865 184.539)">20</text>
+   </g>
+   <g id="text_373">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="668.187691" y="184.539" transform="rotate(-0 668.187691 184.539)">25</text>
+   </g>
+   <g id="text_374">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #ffffff" x="683.934517" y="184.539" transform="rotate(-0 683.934517 184.539)">70</text>
+   </g>
+   <g id="text_375">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="699.681343" y="184.539" transform="rotate(-0 699.681343 184.539)">1</text>
+   </g>
+   <g id="text_376">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="715.42817" y="184.539" transform="rotate(-0 715.42817 184.539)">8</text>
+   </g>
+   <g id="text_377">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="731.174996" y="184.539" transform="rotate(-0 731.174996 184.539)">0</text>
+   </g>
+   <g id="text_378">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Mono'; text-anchor: middle; fill: #14213d" x="746.921822" y="184.539" transform="rotate(-0 746.921822 184.539)">5</text>
+   </g>
+   <g id="text_379">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="628.820626" y="15.054" transform="rotate(-0 628.820626 15.054)">TestSavant large</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_47">
+    <path d="M 761.853935 191.6904 
+L 770.324375 191.6904 
+L 770.324375 22.2816 
+L 761.853935 22.2816 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAwAAADrCAYAAABdNHfdAAABQ0lEQVR4nO2awQ7DMAhDSZf//82dp10b2C/sIYEIac5YDsZx1zXj/f2YgDXNUL3MRQEmFMDqMxiUM2CV2PIwRKvErVGvhx6ThgwaPgfOQAGKyl2yJuRSvabrpXdGzLCVIKtiWU9sWo2diISmHQ8UVF/yiDriHtVnbOkS6KWLbmlwBggYdEsFGTJkhQwvuRngmUMVhmhZpyzKUFClcnPo0TSOGeglh733VymeoWAYY2scqVIHhgxr0BNH37IEvshN0RMZ8EtTfA839FJFWR+GfwDUfNgaCW7tMIcODAunxv5NW4MeKjLEP4Fw8nWQtYO9G/w4cfzvTQH8G8oIZogHrAY9OAZHGWR/lRzfRTFDtErxPTgAsGmH+SignkpLqTUYQc4B2j8EHBeeKEN8CMC7PJ67PxhwYvKx+oyoxNbIOEDVUuMHkSqqmG2wC6EAAAAASUVORK5CYII=" id="image177e53ef12" transform="scale(1 -1) translate(0 -169.2)" x="761.76" y="-21.6" width="8.64" height="169.2"/>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12">
+    <g id="ytick_41">
+     <g id="line2d_81">
+      <defs>
+       <path id="mc41646111e" d="M 0 0 
+L 3.5 0 
+" style="stroke: #14213d; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="191.6904" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_380">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="195.8979" transform="rotate(-0 777.324375 195.8979)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_82">
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="157.80864" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_381">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="162.01614" transform="rotate(-0 777.324375 162.01614)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_83">
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="123.92688" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_382">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="128.13438" transform="rotate(-0 777.324375 128.13438)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_84">
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="90.04512" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_383">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="94.25262" transform="rotate(-0 777.324375 94.25262)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_85">
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="56.16336" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_384">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="60.37086" transform="rotate(-0 777.324375 60.37086)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="line2d_86">
+      <g>
+       <use xlink:href="#mc41646111e" x="770.324375" y="22.2816" style="fill: #14213d; stroke: #14213d; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_385">
+      <text style="font-size: 9px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="777.324375" y="26.4891" transform="rotate(-0 777.324375 26.4891)">1.0</text>
+     </g>
+    </g>
+    <g id="text_386">
+     <text style="font-size: 7px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="800.009531" y="106.986" transform="rotate(-90 800.009531 106.986)">benign false-alarm rate</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2ece3bb535">
+   <rect x="64.454375" y="21.054" width="125.974609" height="171.864"/>
+  </clipPath>
+  <clipPath id="pbf554775fa">
+   <rect x="205.545938" y="21.054" width="125.974609" height="171.864"/>
+  </clipPath>
+  <clipPath id="p3c651f22c5">
+   <rect x="346.6375" y="21.054" width="125.974609" height="171.864"/>
+  </clipPath>
+  <clipPath id="pb61231133d">
+   <rect x="487.729063" y="21.054" width="125.974609" height="171.864"/>
+  </clipPath>
+  <clipPath id="p87f915f081">
+   <rect x="628.820626" y="21.054" width="125.974609" height="171.864"/>
+  </clipPath>
+ </defs>
+</svg>

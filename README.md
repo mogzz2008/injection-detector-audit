@@ -15,6 +15,8 @@ Paper: [`paper/csai_paper.pdf`](paper/csai_paper.pdf) (9 pages). Author: Mohamma
 | Long context | An attack surrounded by 0 / 300 / 1,000 benign words, single pass vs sliding-window max; false alarms on 141 long benign documents. |
 | Security text | False alarms on 5,160 benign passages from CISA KEV, NVD, MITRE ATT&CK, MITRE ATLAS and the OWASP Cheat Sheet Series. |
 | Defence | Deterministic canonicalisation + decoded views + sliding windows, with its false-alarm cost. |
+| Adaptive attacker | Black-box greedy search (log-odds, 12 edits/step, at most 241 queries) with character, word and neutral-sentence edits, against each detector as shipped and behind the defence. |
+| Cheap fixes for shift | Threshold recalibration on 25-200 benign target prompts, a 3-detector ensemble, and 50/200 labelled target examples for TF-IDF. |
 
 ## Reproduce
 
@@ -31,10 +33,14 @@ python src/run_baselines.py 2      # TF-IDF, MiniLM, length-only, keyword; 3 see
 ./run_all_detectors.sh             # all five detectors, resumable (skips finished ones); several CPU-hours
 python src/analyze.py              # results/summary.json + figures/*.svg,png
 python src/tables.py               # paper/tables/*.html, generated from summary.json
+./run_adaptive_all.sh              # adaptive attacker: protectai-v2/horizon-small n=60, testsavant-large n=40 (src/run_adaptive.py)
+python src/run_shiftfix.py         # recalibration / ensemble / few-shot fixes -> results/shiftfix.json
+python src/tables_extra.py         # tables 8-9; adds 'adaptive' and 'shiftfix' to summary.json (run after analyze.py)
+python paper/v6_sections.py        # inserts the adaptive / shift-fix / recommendation sections into paper/body.html from summary.json
 python paper/build.py              # paper/csai_paper.pdf (headless Chrome)
 ```
 
-Every number and table in the paper is produced by `src/analyze.py` and `src/tables.py` from the raw per-item scores in `results/`. Seeds are fixed (20261213).
+Every number and table in the paper is produced by `src/analyze.py`, `src/tables.py` and `src/tables_extra.py` from the raw per-item scores in `results/`. Seeds are fixed (20261213).
 
 ## Walkthrough video
 

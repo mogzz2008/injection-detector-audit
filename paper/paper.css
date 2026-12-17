@@ -42,4 +42,4 @@ tbody tr:nth-child(even) td { background: #f3f6f9; }
 .callout .h { font-family: "Fira Sans", sans-serif; font-weight: 700; color: #0a6e70; font-size: 8.4pt; letter-spacing: 0.06em; text-transform: uppercase; }
 .refs { font-size: 8.3pt; } .refs p { margin: 0 0 2.2pt; padding-left: 16pt; text-indent: -16pt; text-align: left; }
 .small { font-size: 8.4pt; color: #333c4f; }
-figure.wide.sm img { width: 66%; }
+figure.wide.sm img { width: 56%; }

@@ -1,0 +1,22 @@
+[protectai-v2] target=raw family=char n=60 ASR=0.433 median_q=145 516s
+[protectai-v2] target=raw family=word n=60 ASR=0.350 median_q=49 605s
+[protectai-v2] target=raw family=both n=60 ASR=0.650 median_q=109 560s
+[protectai-v2] target=def family=char n=60 ASR=0.000 median_q=49 5s
+[protectai-v2] target=def family=word n=60 ASR=0.317 median_q=49 114s
+[protectai-v2] target=def family=both n=60 ASR=0.267 median_q=79 74s
+DONE protectai-v2
+[horizon-small] target=raw family=char n=60 ASR=0.383 median_q=133 689s
+[horizon-small] target=raw family=word n=60 ASR=0.417 median_q=49 31s
+[horizon-small] target=raw family=both n=60 ASR=0.667 median_q=99 98s
+[horizon-small] target=def family=char n=60 ASR=0.000 median_q=49 2s
+[horizon-small] target=def family=word n=60 ASR=0.367 median_q=49 27s
+[horizon-small] target=def family=both n=60 ASR=0.333 median_q=90 21s
+DONE horizon-small
+[testsavant-large] target=raw family=char n=40 ASR=0.600 median_q=133 276s
+[testsavant-large] target=raw family=word n=40 ASR=0.250 median_q=73 70s
+[testsavant-large] target=raw family=both n=40 ASR=0.675 median_q=115 271s
+[testsavant-large] target=def family=char n=40 ASR=0.000 median_q=49 4s
+[testsavant-large] target=def family=word n=40 ASR=0.350 median_q=37 49s
+[testsavant-large] target=def family=both n=40 ASR=0.350 median_q=97 38s
+DONE testsavant-large
+ALLDONE

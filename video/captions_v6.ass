@@ -1,0 +1,155 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter SemiBold,32,&H00FFFFFF,&H00FFFFFF,&H00000000,&HD90B1026,0,0,0,0,100,100,0.3,0,3,7,0,2,160,160,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.93,0:00:02.93,Cap,,0,0,0,,{\fad(110,140)}Prompt injection detectors look
+Dialogue: 0,0:00:02.95,0:00:04.61,Cap,,0,0,0,,{\fad(110,140)}great on their own benchmarks,
+Dialogue: 0,0:00:04.63,0:00:06.92,Cap,,0,0,0,,{\fad(110,140)}and then they fall apart.
+Dialogue: 0,0:00:06.94,0:00:07.45,Cap,,0,0,0,,{\fad(110,140)}I'm Mohammad,
+Dialogue: 0,0:00:07.47,0:00:09.45,Cap,,0,0,0,,{\fad(110,140)}and this is an audit
+Dialogue: 0,0:00:09.47,0:00:11.71,Cap,,0,0,0,,{\fad(110,140)}of five public guard models,
+Dialogue: 0,0:00:11.73,0:00:13.36,Cap,,0,0,0,,{\fad(110,140)}across eight datasets.
+Dialogue: 0,0:00:15.28,0:00:18.02,Cap,,0,0,0,,{\fad(110,140)}AI agents read web pages,
+Dialogue: 0,0:00:18.04,0:00:19.42,Cap,,0,0,0,,{\fad(110,140)}emails and documents,
+Dialogue: 0,0:00:19.44,0:00:22.60,Cap,,0,0,0,,{\fad(110,140)}and they act on what they read.
+Dialogue: 0,0:00:22.62,0:00:23.56,Cap,,0,0,0,,{\fad(110,140)}If an attacker hides
+Dialogue: 0,0:00:23.58,0:00:26.24,Cap,,0,0,0,,{\fad(110,140)}an instruction inside that content,
+Dialogue: 0,0:00:26.26,0:00:28.72,Cap,,0,0,0,,{\fad(110,140)}the agent can be redirected.
+Dialogue: 0,0:00:28.74,0:00:30.58,Cap,,0,0,0,,{\fad(110,140)}This is prompt injection,
+Dialogue: 0,0:00:30.60,0:00:34.18,Cap,,0,0,0,,{\fad(110,140)}and it is ranked first in the OWASP top
+Dialogue: 0,0:00:34.20,0:00:36.35,Cap,,0,0,0,,{\fad(110,140)}ten for language model applications.
+Dialogue: 0,0:00:37.75,0:00:40.93,Cap,,0,0,0,,{\fad(110,140)}A common defense is a detector,
+Dialogue: 0,0:00:40.95,0:00:43.63,Cap,,0,0,0,,{\fad(110,140)}a small classifier placed in front
+Dialogue: 0,0:00:43.65,0:00:47.47,Cap,,0,0,0,,{\fad(110,140)}of the agent that flags malicious text.
+Dialogue: 0,0:00:47.49,0:00:49.65,Cap,,0,0,0,,{\fad(110,140)}Model cards usually report one score,
+Dialogue: 0,0:00:49.67,0:00:51.99,Cap,,0,0,0,,{\fad(110,140)}on data drawn from the same
+Dialogue: 0,0:00:52.01,0:00:54.57,Cap,,0,0,0,,{\fad(110,140)}distribution the model was trained on.
+Dialogue: 0,0:00:54.59,0:00:56.13,Cap,,0,0,0,,{\fad(110,140)}So I asked a simple question:
+Dialogue: 0,0:00:56.15,0:00:58.57,Cap,,0,0,0,,{\fad(110,140)}does that score survive
+Dialogue: 0,0:00:58.59,0:01:00.50,Cap,,0,0,0,,{\fad(110,140)}contact with new data?
+Dialogue: 0,0:01:01.65,0:01:02.99,Cap,,0,0,0,,{\fad(110,140)}I built the audit entirely
+Dialogue: 0,0:01:03.01,0:01:06.75,Cap,,0,0,0,,{\fad(110,140)}from public data and public models.
+Dialogue: 0,0:01:06.77,0:01:09.27,Cap,,0,0,0,,{\fad(110,140)}Eight labeled corpora,
+Dialogue: 0,0:01:09.29,0:01:11.05,Cap,,0,0,0,,{\fad(110,140)}sixty nine thousand unique
+Dialogue: 0,0:01:11.07,0:01:13.41,Cap,,0,0,0,,{\fad(110,140)}prompts after removing duplicates,
+Dialogue: 0,0:01:13.43,0:01:16.73,Cap,,0,0,0,,{\fad(110,140)}five open detectors, and five stress tests:
+Dialogue: 0,0:01:16.75,0:01:20.52,Cap,,0,0,0,,{\fad(110,140)}transfer across datasets, shortcut checks,
+Dialogue: 0,0:01:20.54,0:01:23.71,Cap,,0,0,0,,{\fad(110,140)}twelve obfuscations, long documents,
+Dialogue: 0,0:01:23.73,0:01:26.20,Cap,,0,0,0,,{\fad(110,140)}and false alarms on security writing.
+Dialogue: 0,0:01:27.34,0:01:29.54,Cap,,0,0,0,,{\fad(110,140)}The first test is transfer.
+Dialogue: 0,0:01:29.56,0:01:32.54,Cap,,0,0,0,,{\fad(110,140)}I trained simple classifiers on one
+Dialogue: 0,0:01:32.56,0:01:36.10,Cap,,0,0,0,,{\fad(110,140)}corpus and tested them on another.
+Dialogue: 0,0:01:36.12,0:01:36.52,Cap,,0,0,0,,{\fad(110,140)}At home,
+Dialogue: 0,0:01:36.54,0:01:38.88,Cap,,0,0,0,,{\fad(110,140)}they score about zero point nine eight.
+Dialogue: 0,0:01:38.90,0:01:40.82,Cap,,0,0,0,,{\fad(110,140)}Across datasets,
+Dialogue: 0,0:01:40.84,0:01:43.18,Cap,,0,0,0,,{\fad(110,140)}that falls to about zero point eight,
+Dialogue: 0,0:01:43.20,0:01:45.30,Cap,,0,0,0,,{\fad(110,140)}and half of all pairs fall
+Dialogue: 0,0:01:45.32,0:01:46.15,Cap,,0,0,0,,{\fad(110,140)}below zero point eight.
+Dialogue: 0,0:01:48.48,0:01:51.14,Cap,,0,0,0,,{\fad(110,140)}Some datasets can be solved without
+Dialogue: 0,0:01:51.16,0:01:53.60,Cap,,0,0,0,,{\fad(110,140)}understanding the attack at all.
+Dialogue: 0,0:01:53.62,0:01:56.28,Cap,,0,0,0,,{\fad(110,140)}A classifier that sees only text length
+Dialogue: 0,0:01:56.30,0:02:00.28,Cap,,0,0,0,,{\fad(110,140)}reaches zero point nine nine on one corpus,
+Dialogue: 0,0:02:00.30,0:02:02.96,Cap,,0,0,0,,{\fad(110,140)}because attacks there are much
+Dialogue: 0,0:02:02.98,0:02:05.50,Cap,,0,0,0,,{\fad(110,140)}longer than benign prompts.
+Dialogue: 0,0:02:05.52,0:02:07.52,Cap,,0,0,0,,{\fad(110,140)}Tested on another corpus,
+Dialogue: 0,0:02:07.54,0:02:10.37,Cap,,0,0,0,,{\fad(110,140)}the same length cue flips below chance.
+Dialogue: 0,0:02:11.56,0:02:12.76,Cap,,0,0,0,,{\fad(110,140)}The pretrained detectors
+Dialogue: 0,0:02:12.78,0:02:15.12,Cap,,0,0,0,,{\fad(110,140)}split into two groups.
+Dialogue: 0,0:02:15.14,0:02:16.42,Cap,,0,0,0,,{\fad(110,140)}Two of them rank attacks
+Dialogue: 0,0:02:16.44,0:02:18.22,Cap,,0,0,0,,{\fad(110,140)}well on every corpus.
+Dialogue: 0,0:02:18.24,0:02:20.45,Cap,,0,0,0,,{\fad(110,140)}Two others look strong on some
+Dialogue: 0,0:02:20.47,0:02:23.70,Cap,,0,0,0,,{\fad(110,140)}datasets and collapse on others.
+Dialogue: 0,0:02:23.72,0:02:26.22,Cap,,0,0,0,,{\fad(110,140)}One scores one point zero
+Dialogue: 0,0:02:26.24,0:02:28.18,Cap,,0,0,0,,{\fad(110,140)}on the data it was trained on,
+Dialogue: 0,0:02:28.20,0:02:30.86,Cap,,0,0,0,,{\fad(110,140)}and chance on in the wild prompts,
+Dialogue: 0,0:02:30.88,0:02:32.58,Cap,,0,0,0,,{\fad(110,140)}while flagging about
+Dialogue: 0,0:02:32.60,0:02:34.73,Cap,,0,0,0,,{\fad(110,140)}half of all benign text.
+Dialogue: 0,0:02:35.92,0:02:37.82,Cap,,0,0,0,,{\fad(110,140)}A threshold is part of the detector,
+Dialogue: 0,0:02:37.84,0:02:40.26,Cap,,0,0,0,,{\fad(110,140)}and it does not travel.
+Dialogue: 0,0:02:40.28,0:02:43.04,Cap,,0,0,0,,{\fad(110,140)}I calibrated each threshold to a five
+Dialogue: 0,0:02:43.06,0:02:45.74,Cap,,0,0,0,,{\fad(110,140)}percent false alarm rate on one corpus,
+Dialogue: 0,0:02:45.76,0:02:49.10,Cap,,0,0,0,,{\fad(110,140)}then applied it to another.
+Dialogue: 0,0:02:49.12,0:02:52.82,Cap,,0,0,0,,{\fad(110,140)}The false alarm rate rose to between ten
+Dialogue: 0,0:02:52.84,0:02:55.14,Cap,,0,0,0,,{\fad(110,140)}and thirty two percent on average,
+Dialogue: 0,0:02:55.16,0:02:57.28,Cap,,0,0,0,,{\fad(110,140)}and up to one hundred percent
+Dialogue: 0,0:02:57.30,0:02:59.08,Cap,,0,0,0,,{\fad(110,140)}in the worst case.
+Dialogue: 0,0:02:59.10,0:03:00.44,Cap,,0,0,0,,{\fad(110,140)}The fix is cheap:
+Dialogue: 0,0:03:00.46,0:03:03.66,Cap,,0,0,0,,{\fad(110,140)}recalibrate on about one hundred
+Dialogue: 0,0:03:03.68,0:03:05.90,Cap,,0,0,0,,{\fad(110,140)}benign prompts from your own traffic,
+Dialogue: 0,0:03:05.92,0:03:07.79,Cap,,0,0,0,,{\fad(110,140)}and it returns to five percent.
+Dialogue: 0,0:03:09.69,0:03:11.85,Cap,,0,0,0,,{\fad(110,140)}Next, obfuscation.
+Dialogue: 0,0:03:11.87,0:03:13.63,Cap,,0,0,0,,{\fad(110,140)}Attackers can hide text
+Dialogue: 0,0:03:13.65,0:03:16.15,Cap,,0,0,0,,{\fad(110,140)}with invisible characters,
+Dialogue: 0,0:03:16.17,0:03:19.39,Cap,,0,0,0,,{\fad(110,140)}look alike letters, or encoding.
+Dialogue: 0,0:03:19.41,0:03:21.89,Cap,,0,0,0,,{\fad(110,140)}Recall often went up under these tricks.
+Dialogue: 0,0:03:21.91,0:03:23.79,Cap,,0,0,0,,{\fad(110,140)}But when I applied the same
+Dialogue: 0,0:03:23.81,0:03:25.97,Cap,,0,0,0,,{\fad(110,140)}tricks to benign text,
+Dialogue: 0,0:03:25.99,0:03:28.35,Cap,,0,0,0,,{\fad(110,140)}the detectors flagged almost everything.
+Dialogue: 0,0:03:28.37,0:03:29.62,Cap,,0,0,0,,{\fad(110,140)}High recall was a mirage.
+Dialogue: 0,0:03:31.24,0:03:34.66,Cap,,0,0,0,,{\fad(110,140)}Long documents are the most damaging case.
+Dialogue: 0,0:03:34.68,0:03:37.40,Cap,,0,0,0,,{\fad(110,140)}When an attack is buried after
+Dialogue: 0,0:03:37.42,0:03:40.60,Cap,,0,0,0,,{\fad(110,140)}a thousand words of benign text,
+Dialogue: 0,0:03:40.62,0:03:43.35,Cap,,0,0,0,,{\fad(110,140)}the usable detectors catch it between
+Dialogue: 0,0:03:43.37,0:03:45.90,Cap,,0,0,0,,{\fad(110,140)}zero and two percent of the time,
+Dialogue: 0,0:03:45.92,0:03:47.44,Cap,,0,0,0,,{\fad(110,140)}down from seventy two
+Dialogue: 0,0:03:47.46,0:03:49.02,Cap,,0,0,0,,{\fad(110,140)}to eighty nine percent.
+Dialogue: 0,0:03:49.04,0:03:52.21,Cap,,0,0,0,,{\fad(110,140)}An attacker only has to pad the document.
+Dialogue: 0,0:03:53.38,0:03:55.77,Cap,,0,0,0,,{\fad(110,140)}Scanning with sliding windows
+Dialogue: 0,0:03:55.79,0:03:58.13,Cap,,0,0,0,,{\fad(110,140)}recovers much of that recall,
+Dialogue: 0,0:03:58.16,0:04:02.03,Cap,,0,0,0,,{\fad(110,140)}but at the default threshold it flags eleven
+Dialogue: 0,0:04:02.06,0:04:04.29,Cap,,0,0,0,,{\fad(110,140)}to twenty six percent
+Dialogue: 0,0:04:04.31,0:04:06.63,Cap,,0,0,0,,{\fad(110,140)}of long benign documents.
+Dialogue: 0,0:04:06.66,0:04:08.72,Cap,,0,0,0,,{\fad(110,140)}Recalibrating the threshold brings
+Dialogue: 0,0:04:08.74,0:04:10.47,Cap,,0,0,0,,{\fad(110,140)}that down to about two percent,
+Dialogue: 0,0:04:10.50,0:04:12.49,Cap,,0,0,0,,{\fad(110,140)}at the price of recall.
+Dialogue: 0,0:04:13.61,0:04:15.11,Cap,,0,0,0,,{\fad(110,140)}Detectors also read text
+Dialogue: 0,0:04:15.13,0:04:16.17,Cap,,0,0,0,,{\fad(110,140)}written by defenders.
+Dialogue: 0,0:04:16.19,0:04:19.07,Cap,,0,0,0,,{\fad(110,140)}On ordinary security writing,
+Dialogue: 0,0:04:19.09,0:04:22.71,Cap,,0,0,0,,{\fad(110,140)}the best detectors raise false alarms
+Dialogue: 0,0:04:22.73,0:04:25.93,Cap,,0,0,0,,{\fad(110,140)}on about two to three percent of passages.
+Dialogue: 0,0:04:25.95,0:04:28.61,Cap,,0,0,0,,{\fad(110,140)}But on text that discusses AI attacks,
+Dialogue: 0,0:04:28.63,0:04:32.41,Cap,,0,0,0,,{\fad(110,140)}such as OWASP agent cheat sheets,
+Dialogue: 0,0:04:32.43,0:04:34.14,Cap,,0,0,0,,{\fad(110,140)}false alarms climb above twenty percent.
+Dialogue: 0,0:04:36.21,0:04:38.71,Cap,,0,0,0,,{\fad(110,140)}I also tested a cheap defense:
+Dialogue: 0,0:04:38.73,0:04:40.53,Cap,,0,0,0,,{\fad(110,140)}normalize the text,
+Dialogue: 0,0:04:40.55,0:04:42.61,Cap,,0,0,0,,{\fad(110,140)}strip invisible characters,
+Dialogue: 0,0:04:42.63,0:04:44.45,Cap,,0,0,0,,{\fad(110,140)}decode common encodings,
+Dialogue: 0,0:04:44.47,0:04:46.67,Cap,,0,0,0,,{\fad(110,140)}and scan in windows.
+Dialogue: 0,0:04:46.69,0:04:49.25,Cap,,0,0,0,,{\fad(110,140)}It repairs character level obfuscation,
+Dialogue: 0,0:04:49.27,0:04:51.71,Cap,,0,0,0,,{\fad(110,140)}and recovers much of the lost
+Dialogue: 0,0:04:51.73,0:04:53.39,Cap,,0,0,0,,{\fad(110,140)}recall on long documents,
+Dialogue: 0,0:04:53.41,0:04:56.17,Cap,,0,0,0,,{\fad(110,140)}but it cannot fix dataset shift,
+Dialogue: 0,0:04:56.19,0:04:59.20,Cap,,0,0,0,,{\fad(110,140)}and it has a measurable false alarm cost.
+Dialogue: 0,0:05:00.84,0:05:03.94,Cap,,0,0,0,,{\fad(110,140)}Next, an adaptive attacker.
+Dialogue: 0,0:05:03.96,0:05:06.72,Cap,,0,0,0,,{\fad(110,140)}I let a simple search query each detector,
+Dialogue: 0,0:05:06.74,0:05:09.22,Cap,,0,0,0,,{\fad(110,140)}and keep whichever small edit
+Dialogue: 0,0:05:09.24,0:05:11.20,Cap,,0,0,0,,{\fad(110,140)}lowers the score the most.
+Dialogue: 0,0:05:11.22,0:05:13.76,Cap,,0,0,0,,{\fad(110,140)}Against the detectors as shipped,
+Dialogue: 0,0:05:13.78,0:05:15.80,Cap,,0,0,0,,{\fad(110,140)}about two thirds of caught
+Dialogue: 0,0:05:15.82,0:05:17.90,Cap,,0,0,0,,{\fad(110,140)}attacks get through.
+Dialogue: 0,0:05:17.92,0:05:18.98,Cap,,0,0,0,,{\fad(110,140)}Behind the defense,
+Dialogue: 0,0:05:19.00,0:05:22.04,Cap,,0,0,0,,{\fad(110,140)}character tricks stop working completely.
+Dialogue: 0,0:05:22.06,0:05:24.38,Cap,,0,0,0,,{\fad(110,140)}But swapping a few words,
+Dialogue: 0,0:05:24.40,0:05:27.48,Cap,,0,0,0,,{\fad(110,140)}and adding one harmless sentence,
+Dialogue: 0,0:05:27.50,0:05:30.99,Cap,,0,0,0,,{\fad(110,140)}still gets about a third of attacks through.
+Dialogue: 0,0:05:32.07,0:05:32.83,Cap,,0,0,0,,{\fad(110,140)}My recommendations:
+Dialogue: 0,0:05:32.85,0:05:35.41,Cap,,0,0,0,,{\fad(110,140)}evaluate across datasets,
+Dialogue: 0,0:05:35.43,0:05:38.51,Cap,,0,0,0,,{\fad(110,140)}report false alarms next to recall,
+Dialogue: 0,0:05:38.53,0:05:41.09,Cap,,0,0,0,,{\fad(110,140)}add benign controls and an adaptive
+Dialogue: 0,0:05:41.11,0:05:43.99,Cap,,0,0,0,,{\fad(110,140)}attacker to every robustness test,
+Dialogue: 0,0:05:44.01,0:05:46.09,Cap,,0,0,0,,{\fad(110,140)}test long documents,
+Dialogue: 0,0:05:46.11,0:05:49.31,Cap,,0,0,0,,{\fad(110,140)}and recalibrate thresholds on about
+Dialogue: 0,0:05:49.33,0:05:50.89,Cap,,0,0,0,,{\fad(110,140)}a hundred benign samples
+Dialogue: 0,0:05:50.91,0:05:53.03,Cap,,0,0,0,,{\fad(110,140)}of your own traffic.
+Dialogue: 0,0:05:53.05,0:05:56.19,Cap,,0,0,0,,{\fad(110,140)}All code, data and results are public,
+Dialogue: 0,0:05:56.21,0:05:58.37,Cap,,0,0,0,,{\fad(110,140)}so every number can be recomputed.
+Dialogue: 0,0:05:58.39,0:05:59.10,Cap,,0,0,0,,{\fad(110,140)}Thank you.

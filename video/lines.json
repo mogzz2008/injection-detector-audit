@@ -29,7 +29,7 @@
  },
  {
   "id": "s08",
-  "say": "A threshold is part of the detector, and it does not travel. I calibrated each threshold to a five percent false alarm rate on one corpus, then applied it to another. The false alarm rate rose to between ten and thirty two percent on average, and up to one hundred percent in the worst case."
+  "say": "A threshold is part of the detector, and it does not travel. I calibrated each threshold to a five percent false alarm rate on one corpus, then applied it to another. The false alarm rate rose to between ten and thirty two percent on average, and up to one hundred percent in the worst case. The fix is cheap: recalibrate on about one hundred benign prompts from your own traffic, and it returns to five percent."
  },
  {
   "id": "s09",
@@ -52,7 +52,11 @@
   "say": "I also tested a cheap defense: normalize the text, strip invisible characters, decode common encodings, and scan in windows. It repairs character level obfuscation, and recovers much of the lost recall on long documents, but it cannot fix dataset shift, and it has a measurable false alarm cost."
  },
  {
+  "id": "s13b",
+  "say": "Next, an adaptive attacker. I let a simple search query each detector, and keep whichever small edit lowers the score the most. Against the detectors as shipped, about two thirds of caught attacks get through. Behind the defense, character tricks stop working completely. But swapping a few words, and adding one harmless sentence, still gets about a third of attacks through."
+ },
+ {
   "id": "s14",
-  "say": "My recommendations: evaluate across datasets, report false alarms next to recall, add benign controls to every perturbation, test long documents, and calibrate thresholds on traffic that matches your own. None of these failures needs an adaptive attacker. All code, data and results are public, so every number can be recomputed. Thank you."
+  "say": "My recommendations: evaluate across datasets, report false alarms next to recall, add benign controls and an adaptive attacker to every robustness test, test long documents, and recalibrate thresholds on about a hundred benign samples of your own traffic. All code, data and results are public, so every number can be recomputed. Thank you."
  }
 ]

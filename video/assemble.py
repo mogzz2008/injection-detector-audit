@@ -5,6 +5,7 @@ import json, os, subprocess, sys
 sys.path.insert(0, '/workspace/video-kit')
 import numpy as np
 from lib import captions as C, mixer as M, music as MU
+TRANS = ['smoothleft', 'slideleft', 'circleopen', 'smoothup', 'slideup', 'smoothright']  # varied slide-to-slide transitions (v6)
 V = os.path.dirname(os.path.abspath(__file__)); FPS = 60; XF = 0.5; LEAD = 0.45; TAIL = 0.75; SR = 48000
 lines = json.load(open(f'{V}/lines.json'))
 def dur_of(p):
@@ -46,7 +47,7 @@ inp = []
 for s in segs: inp += ['-i', s]
 fc = []; prev = '[0:v]'
 for i in range(1, len(segs)):
-    fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={starts[i]:.3f}[v{i}]"); prev = f'[v{i}]'
+    fc.append(f"{prev}[{i}:v]xfade=transition={TRANS[(i - 1) % len(TRANS)]}:duration={XF}:offset={starts[i]:.3f}[v{i}]"); prev = f'[v{i}]'
 _vo = f'{V}/video_only.mp4'
 _reuse = os.path.exists(_vo) and all(os.path.getmtime(_vo) > os.path.getmtime(x) for x in segs) and abs(dur_of(_vo) - total) < 0.5
 if _reuse: print('video_only reused', flush=True)
@@ -68,6 +69,16 @@ for t, st in zip(tl, starts):
     words = [{'w': x.word.strip(), 't': x.start, 'd': x.end - x.start} for s in segs_w for x in s.words]
     events += C.cues(t['say'], words, off)
 voice = voice[:int(total * SR)]
+# v6: merge zero-length / inverted cues (whisper sometimes gives a word end <= start) into the following cue
+_ev = []
+for e in events:
+    if _ev and _ev[-1][1] - _ev[-1][0] < 0.15:
+        a = _ev.pop(); e = [a[0], max(e[1], a[1]), a[2] + ' ' + e[2]]
+    _ev.append(list(e))
+if len(_ev) > 1 and _ev[-1][1] - _ev[-1][0] < 0.15:
+    a = _ev.pop(); _ev[-1] = [_ev[-1][0], max(a[1], _ev[-1][1]), _ev[-1][2] + ' ' + a[2]]
+for k in range(1, len(_ev)): _ev[k][0] = max(_ev[k][0], _ev[k - 1][1] + 0.01) if _ev[k][0] < _ev[k - 1][1] else _ev[k][0]
+print('caption cues', len(events), '->', len(_ev), flush=True); events = _ev
 # ---- music bed
 bed_path = f'{V}/music_bed.wav'
 MU.make_bed(bed_path, total + 1.0, mood='night', bar_s=6.4, seed=5)
@@ -77,6 +88,11 @@ bed = bed * g[:, None]
 # bed level: set bed alone to about -30 LUFS before ducking -> scale
 bed *= 10 ** ((-27 - M._db(bed / np.maximum(g[:, None], 1e-6))) / 20)
 mix = voice + bed
+# v6: soft whoosh on every slide transition, mixed well under the voice
+MU.sfx_whoosh(f'{V}/whoosh.wav', dur=0.55)
+wh = M.load_stereo(f'{V}/whoosh.wav', SR, int(0.6 * SR)); wh *= 10 ** (-16 / 20) / max(1e-6, np.abs(wh).max())
+for st in starts[1:]:
+    i0 = int(max(0, st - 0.12) * SR); seg = wh[:max(0, min(len(wh), len(mix) - i0))]; mix[i0:i0 + len(seg)] += seg
 fade = int(2.0 * SR); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]
 fi = int(0.8 * SR); mix[:fi] *= np.linspace(0, 1, fi)[:, None]
 M.write_stereo(f'{V}/mix_raw.wav', mix, SR)
@@ -95,7 +111,7 @@ import re
 txt = re.sub(r'Style: Cap,.*', 'Style: Cap,Inter SemiBold,32,&H00FFFFFF,&H00FFFFFF,&H00000000,&HD90B1026,0,0,0,0,100,100,0.3,0,3,7,0,2,160,160,80,1', txt)
 open(ass, 'w').write(txt)
 json.dump(events, open(f'{V}/caption_events.json', 'w'), indent=1)
-run(['ffmpeg','-y','-v','error','-i',f'{V}/video_only.mp4','-i',f'{V}/mix_final.wav','-vf',f"ass={ass}:fontsdir=/usr/share/fonts",'-t',f'{total:.3f}','-c:v','libx264','-preset','slow','-crf','16','-r',str(FPS),'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-shortest',f'{V}/csai_walkthrough.mp4'])
+run(['ffmpeg','-y','-v','error','-i',f'{V}/video_only.mp4','-i',f'{V}/mix_final.wav','-vf',f"ass={ass}:fontsdir=/usr/share/fonts",'-t',f'{total:.3f}','-c:v','libx264','-preset','medium','-threads','3','-crf','16','-r',str(FPS),'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-shortest',f'{V}/csai_walkthrough.mp4'])
 print('FINAL DONE', round(total, 2))
 # DURATION CHECK: the final file must cover every slide
 _out = [f for f in (f'{V}/csai_walkthrough.mp4', f'{V}/csai_walkthrough_captions.mp4') if os.path.exists(f) and os.path.getmtime(f) > os.path.getmtime(__file__)]

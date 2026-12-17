@@ -44,7 +44,7 @@ Every number and table in the paper is produced by `src/analyze.py`, `src/tables
 
 ## Walkthrough video
 
-The slide deck (14 slides, HTML/CSS) and the walkthrough video are built from the same figures. Slide sources are in [`slides/`](slides/), and the video build scripts (`states.py`, `clips.py`, `assemble.py`) and narration script (`lines.json`) are in [`video/`](video/). The narration uses the author's own AI voice clone.
+The slide deck (15 slides, HTML/CSS) and the walkthrough video are built from the same figures. Slide sources are in [`slides/`](slides/), and the video build scripts (`states.py`, `clips_v6.py` with `focus.py`, `assemble.py`, `join_seq.py`, `captions_v6.py`, `mux_v6.sh`) and narration script (`lines.json`) are in [`video/`](video/). The narration uses the author's own AI voice clone.
 
 ## Layout
 

@@ -36,6 +36,10 @@ python paper/build.py              # paper/csai_paper.pdf (headless Chrome)
 
 Every number and table in the paper is produced by `src/analyze.py` and `src/tables.py` from the raw per-item scores in `results/`. Seeds are fixed (20261213).
 
+## Walkthrough video
+
+The slide deck (14 slides, HTML/CSS) and the walkthrough video are built from the same figures. Slide sources are in [`slides/`](slides/), and the video build scripts (`states.py`, `clips.py`, `assemble.py`) and narration script (`lines.json`) are in [`video/`](video/). The narration uses the author's own AI voice clone.
+
 ## Layout
 
 - `src/` – data download, corpus building, detector suite, baselines, analysis, tables
@@ -44,6 +48,8 @@ Every number and table in the paper is produced by `src/analyze.py` and `src/tab
 - `paper/` – paper source (`body.html`, `paper.css`), generated tables, PDF
 - `data/` – pinned source metadata and dedup report (raw downloads are re-fetched by the scripts and not committed)
 - `models/REVISIONS.json` – pinned detector revisions
+- `slides/` – slide deck sources (HTML/CSS) and rendered PNGs
+- `video/` – walkthrough video build scripts and narration script
 
 ## Notes and caveats
 

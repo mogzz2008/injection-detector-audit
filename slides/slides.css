@@ -1,0 +1,25 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{font-family:"Fira Sans","Inter",sans-serif;background:#0a1024;color:#eef2f8;position:relative}
+.bg{position:absolute;inset:0;background:
+ radial-gradient(1100px 700px at 85% -10%, rgba(10,147,150,.28), transparent 60%),
+ radial-gradient(900px 700px at -10% 110%, rgba(251,86,7,.20), transparent 60%),
+ linear-gradient(160deg,#0a1024 0%,#0e1733 55%,#0a1024 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at center,#000 40%,transparent 85%)}
+.slide{position:absolute;inset:0;padding:84px 110px 110px}
+.kicker{font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:#3fd0c9;font-weight:600;display:flex;align-items:center;gap:16px}
+.kicker:before{content:"";width:44px;height:4px;background:#fb5607;border-radius:2px}
+h1{font-size:74px;line-height:1.06;font-weight:700;letter-spacing:-.015em;margin-top:18px}
+h2{font-size:62px;line-height:1.08;font-weight:700;letter-spacing:-.012em;margin-top:16px}
+.accent{color:#ffb703}.teal{color:#3fd0c9}.orange{color:#ff7b3a}
+.lead{font-size:32px;line-height:1.4;color:#c3cde0;margin-top:22px;max-width:1500px}
+.foot{position:absolute;left:110px;right:110px;bottom:44px;display:flex;justify-content:space-between;align-items:center;font-size:21px;color:#7f8ba6;letter-spacing:.04em}
+.foot .bar{position:absolute;left:0;right:0;top:-16px;height:3px;background:rgba(255,255,255,.08);border-radius:2px}
+.foot .bar i{display:block;height:100%;background:linear-gradient(90deg,#0a9396,#fb5607);border-radius:2px}
+.card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:22px;padding:30px 34px;backdrop-filter:blur(2px)}
+.fig{background:#fbfaf7;border-radius:20px;padding:18px 22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.fig img{width:100%;display:block}
+.stat{font-family:"IBM Plex Mono",monospace;font-weight:600;letter-spacing:-.02em}
+.chip{display:inline-block;padding:8px 18px;border-radius:999px;font-size:23px;font-weight:600;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+[data-a]{opacity:0}

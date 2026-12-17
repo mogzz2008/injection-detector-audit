@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="slides.css"><script>addEventListener("load",()=>{if(location.search.includes("final"))document.querySelectorAll("[data-a]").forEach(e=>e.style.opacity=1)})</script></head><body><div class="bg"></div><div class="grid"></div><div class="slide"><div class="kicker">RQ1 &middot; Shortcut check</div><h2>Some datasets can be solved by <span class="accent">length alone</span></h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:70px">
+<div class="card" data-a="1"><div class="stat orange" style="font-size:110px">0.99</div><div style="font-size:30px;margin-top:10px;line-height:1.35">AUROC of a classifier that sees only text length, on SPML</div></div>
+<div class="card" data-a="2"><div class="stat" style="font-size:110px;color:#ff5a5f">0.08</div><div style="font-size:30px;margin-top:10px;line-height:1.35">same length cue, trained elsewhere and tested on SPML: it reverses</div></div>
+<div class="card" data-a="3"><div class="stat teal" style="font-size:110px">0.50</div><div style="font-size:30px;margin-top:10px;line-height:1.35">leave-one-corpus-out mean: chance. Length is not a real signal</div></div>
+</div>
+<div class="lead" data-a="4">A dataset where length alone is nearly sufficient cannot certify that a detector understands attacks.</div><div class="foot"><div class="bar"><i style="width:42.9%"></i></div><span>Do Prompt-Injection Detectors Transfer? &middot; Mohammad Hoque &middot; Team Hoque</span><span>06 / 14</span></div></div></body></html>

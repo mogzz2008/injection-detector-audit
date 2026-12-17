@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "say": "Prompt injection detectors look great on their own benchmarks, and then they fall apart. I'm Mohammad, and this is an audit of five public guard models, across eight datasets."
+ },
+ {
+  "id": "s02",
+  "say": "AI agents read web pages, emails and documents, and they act on what they read. If an attacker hides an instruction inside that content, the agent can be redirected. This is prompt injection, and it is ranked first in the OWASP top ten for language model applications."
+ },
+ {
+  "id": "s03",
+  "say": "A common defense is a detector, a small classifier placed in front of the agent that flags malicious text. Model cards usually report one score, on data drawn from the same distribution the model was trained on. So I asked a simple question: does that score survive contact with new data?"
+ },
+ {
+  "id": "s04",
+  "say": "I built the audit entirely from public data and public models. Eight labeled corpora, sixty nine thousand unique prompts after removing duplicates, five open detectors, and five stress tests: transfer across datasets, shortcut checks, twelve obfuscations, long documents, and false alarms on security writing."
+ },
+ {
+  "id": "s05",
+  "say": "The first test is transfer. I trained simple classifiers on one corpus and tested them on another. At home, they score about zero point nine eight. Across datasets, that falls to about zero point eight, and half of all pairs fall below zero point eight."
+ },
+ {
+  "id": "s06",
+  "say": "Some datasets can be solved without understanding the attack at all. A classifier that sees only text length reaches zero point nine nine on one corpus, because attacks there are much longer than benign prompts. Tested on another corpus, the same length cue flips below chance."
+ },
+ {
+  "id": "s07",
+  "say": "The pretrained detectors split into two groups. Two of them rank attacks well on every corpus. Two others look strong on some datasets and collapse on others. One scores one point zero on the data it was trained on, and chance on in the wild prompts, while flagging about half of all benign text."
+ },
+ {
+  "id": "s08",
+  "say": "A threshold is part of the detector, and it does not travel. I calibrated each threshold to a five percent false alarm rate on one corpus, then applied it to another. The false alarm rate rose to between ten and thirty two percent on average, and up to one hundred percent in the worst case."
+ },
+ {
+  "id": "s09",
+  "say": "Next, obfuscation. Attackers can hide text with invisible characters, look alike letters, or encoding. Recall often went up under these tricks. But when I applied the same tricks to benign text, the detectors flagged almost everything. High recall was a mirage."
+ },
+ {
+  "id": "s10",
+  "say": "Long documents are the most damaging case. When an attack is buried after a thousand words of benign text, the usable detectors catch it between zero and two percent of the time, down from seventy two to eighty nine percent. An attacker only has to pad the document."
+ },
+ {
+  "id": "s11",
+  "say": "Scanning with sliding windows recovers much of that recall, but at the default threshold it flags eleven to twenty six percent of long benign documents. Recalibrating the threshold brings that down to about two percent, at the price of recall."
+ },
+ {
+  "id": "s12",
+  "say": "Detectors also read text written by defenders. On ordinary security writing, the best detectors raise false alarms on about two to three percent of passages. But on text that discusses AI attacks, such as OWASP agent cheat sheets, false alarms climb above twenty percent."
+ },
+ {
+  "id": "s13",
+  "say": "I also tested a cheap defense: normalize the text, strip invisible characters, decode common encodings, and scan in windows. It repairs character level obfuscation, and recovers much of the lost recall on long documents, but it cannot fix dataset shift, and it has a measurable false alarm cost."
+ },
+ {
+  "id": "s14",
+  "say": "My recommendations: evaluate across datasets, report false alarms next to recall, add benign controls to every perturbation, test long documents, and calibrate thresholds on traffic that matches your own. None of these failures needs an adaptive attacker. All code, data and results are public, so every number can be recomputed. Thank you."
+ }
+]

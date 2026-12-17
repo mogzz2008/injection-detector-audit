@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="247.248pt" viewBox="0 0 628.2 247.248" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T09:44:00.521903</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 247.248 
+L 628.2 247.248 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.244 225.6336 
+L 158.976 225.6336 
+Q 165.672 225.6336 165.672 218.9808 
+L 165.672 28.2672 
+Q 165.672 21.6144 158.976 21.6144 
+L 17.244 21.6144 
+Q 10.548 21.6144 10.548 28.2672 
+L 10.548 218.9808 
+Q 10.548 225.6336 17.244 225.6336 
+z
+" clip-path="url(#pfaeb7aeb5b)" style="fill: #eef4fb; stroke: #3a6ea5; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 201.384 225.6336 
+L 359.856 225.6336 
+Q 366.552 225.6336 366.552 218.9808 
+L 366.552 28.2672 
+Q 366.552 21.6144 359.856 21.6144 
+L 201.384 21.6144 
+Q 194.688 21.6144 194.688 28.2672 
+L 194.688 218.9808 
+Q 194.688 225.6336 201.384 225.6336 
+z
+" clip-path="url(#pfaeb7aeb5b)" style="fill: #fff4ec; stroke: #fb5607; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 402.264 225.6336 
+L 605.376 225.6336 
+Q 612.072 225.6336 612.072 218.9808 
+L 612.072 28.2672 
+Q 612.072 21.6144 605.376 21.6144 
+L 402.264 21.6144 
+Q 395.568 21.6144 395.568 28.2672 
+L 395.568 218.9808 
+Q 395.568 225.6336 402.264 225.6336 
+z
+" clip-path="url(#pfaeb7aeb5b)" style="fill: #eef8f6; stroke: #0a9396; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.785684 123.624 
+Q 180.178857 123.624 190.230389 123.624 
+" clip-path="url(#pfaeb7aeb5b)" style="fill: none; stroke: #14213d; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 185.830389 121.424 
+L 190.230389 123.624 
+L 185.830389 125.824 
+z
+" clip-path="url(#pfaeb7aeb5b)" style="fill: #14213d; stroke: #14213d; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 369.665684 123.624 
+Q 381.058857 123.624 391.110389 123.624 
+" clip-path="url(#pfaeb7aeb5b)" style="fill: none; stroke: #14213d; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 386.710389 121.424 
+L 391.110389 123.624 
+L 386.710389 125.824 
+z
+" clip-path="url(#pfaeb7aeb5b)" style="fill: #14213d; stroke: #14213d; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="88.11" y="41.1944" transform="rotate(-0 88.11 41.1944)">INPUTS (all public)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="57.2904" transform="rotate(-0 21.708 57.2904)">8 labelled corpora</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="72.2592" transform="rotate(-0 21.708 72.2592)">  69k unique prompts after dedup</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="87.228" transform="rotate(-0 21.708 87.228)">5 pretrained detectors</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="102.1968" transform="rotate(-0 21.708 102.1968)">  pinned model revisions</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="117.1656" transform="rotate(-0 21.708 117.1656)">Benign security prose:</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="132.1344" transform="rotate(-0 21.708 132.1344)">  CISA KEV, NVD, ATT&amp;CK,</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="147.1032" transform="rotate(-0 21.708 147.1032)">  ATLAS, OWASP</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="21.708" y="162.072" transform="rotate(-0 21.708 162.072)">144 OWASP cheat-sheet docs</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="280.62" y="41.1944" transform="rotate(-0 280.62 41.1944)">FIVE STRESS TESTS</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="57.2904" transform="rotate(-0 205.848 57.2904)">1  Cross-corpus transfer</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="72.2592" transform="rotate(-0 205.848 72.2592)">     (train on A, test on B)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="87.228" transform="rotate(-0 205.848 87.228)">2  Shortcut checks</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="102.1968" transform="rotate(-0 205.848 102.1968)">     (length-only, keyword)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="117.1656" transform="rotate(-0 205.848 117.1656)">3  Obfuscation: 12 transforms</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="132.1344" transform="rotate(-0 205.848 132.1344)">     + benign controls</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="147.1032" transform="rotate(-0 205.848 147.1032)">4  Long-context dilution</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="162.072" transform="rotate(-0 205.848 162.072)">     (0 / 300 / 1,000 words)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="177.0408" transform="rotate(-0 205.848 177.0408)">5  False alarms on</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="205.848" y="192.0096" transform="rotate(-0 205.848 192.0096)">     defenders' own text</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: middle; fill: #14213d" x="503.82" y="41.1944" transform="rotate(-0 503.82 41.1944)">MEASURES AND A DEFENCE</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="57.2904" transform="rotate(-0 406.728 57.2904)">AUROC; recall at 0.5 and at a</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="72.2592" transform="rotate(-0 406.728 72.2592)">  fixed 1% / 5% false-alarm budget</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="87.228" transform="rotate(-0 406.728 87.228)">Threshold transfer across corpora</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="102.1968" transform="rotate(-0 406.728 102.1968)">Wilson / bootstrap 95% intervals</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="132.1344" transform="rotate(-0 406.728 132.1344)">Defence: canonicalise + decode</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="147.1032" transform="rotate(-0 406.728 147.1032)">  views, sliding-window max,</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="162.072" transform="rotate(-0 406.728 162.072)">  threshold calibrated on benign</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.2px; font-family: 'Fira Sans', 'DejaVu Sans'; text-anchor: start; fill: #14213d" x="406.728" y="177.0408" transform="rotate(-0 406.728 177.0408)">  long documents</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfaeb7aeb5b">
+   <rect x="7.2" y="7.2" width="613.8" height="232.848"/>
+  </clipPath>
+ </defs>
+</svg>
